@@ -1,0 +1,283 @@
+const tourism = "https://www.indonesia.travel";
+const aprilToOctober = [4, 5, 6, 7, 8, 9, 10];
+const itineraryCheckDate = "2026-12-01";
+
+export const indonesia = [
+  {
+    id: "lombok",
+    name: "龙目岛与吉利群岛",
+    location: "印度尼西亚 · 西努沙登加拉",
+    tagline: "白沙、海龟与小岛骑行",
+    months: aprilToOctober,
+    season: "4–10 月通常较干。南岸冲浪和吉利群岛出海用不同的海区预报。",
+    styles: ["浮潜", "跳岛", "沙滩慢游", "冲浪", "吃逛"],
+    plays: [
+      { title: "吉利群岛浮潜", text: "从吉利特拉旺安或吉利艾尔参加拼船，问清岛际停靠、装备和当天海况。", map: "Gili Islands, Lombok" },
+      { title: "吉利特拉旺安骑行", text: "岛上以步行和骑行出行为主，可到西侧沙滩看日落。", map: "Sunset Point Gili Trawangan" },
+      { title: "南岸的塞隆布拉纳克", text: "如果住南岸，可在这片弧形沙滩散步，或按当天条件约初学冲浪课。", map: "Selong Belanak Beach, Lombok" },
+    ],
+    itinerary: [
+      "飞龙目岛，车到邦萨尔再乘船去吉利艾尔。",
+      "看海况安排拼船，下午留在岛上散步。",
+      "骑车或步行看海，在岛上吃烤鱼。想看南岸可提前一晚回龙目本岛。",
+      "搭早船回邦萨尔，留足陆路时间去机场。",
+    ],
+    foods: [
+      { title: "塔利旺烤鸡 · Ayam Taliwang", text: "龙目的炭烤辣鸡，配米饭和水菠菜，点餐时可以请店家少辣。" },
+      { title: "拌空心菜 · Plecing Kangkung", text: "空心菜配辣椒番茄酱，适合和烤鸡一起点。" },
+      { title: "海边烤鱼 · Ikan Bakar", text: "在吉利找按份出售的烤鱼，也可先问当日整条鱼的价格。" },
+    ],
+    arrival: [
+      { title: "龙目机场 LOP 到吉利", text: "先预约车到北部邦萨尔港，再坐公共船或拼快艇上岛。" },
+      { title: "到南岸库塔", text: "从机场直接约车去库塔或塞隆布拉纳克。吉利和南岸之间要转船和汽车。" },
+    ],
+    stays: [
+      { title: "吉利艾尔", text: "村落小，步行可到餐厅和海边，适合把时间留给浮潜和休息。", map: "Gili Air, Lombok" },
+      { title: "龙目库塔", text: "去南岸沙滩方便，适合想冲浪或想在本岛开车游览的人。", map: "Kuta, Lombok" },
+    ],
+    costs: { lodging: [460, 1100], food: [270, 600], transport: [240, 620], activities: [160, 560] },
+    budgetNote: "从龙目机场算起，含港口车船往返和一次普通拼船。巴厘岛跨海快船、私船及深潜单列。",
+    sources: [
+      { label: "印尼旅游部 · 龙目岛", url: tourism + "/id/en/destination/bali-nusa-tenggara/west-nusa-tenggara/lombok" },
+      { label: "印尼旅游部 · 吉利群岛", url: tourism + "/id/id/destination/bali-nusa-tenggara/west-nusa-tenggara/gili-trawangan" },
+    ],
+    verified: itineraryCheckDate,
+  },
+  {
+    id: "labuan-bajo",
+    name: "纳闽巴霍与科莫多",
+    location: "印度尼西亚 · 弗洛勒斯岛西端",
+    tagline: "帕达尔海湾与科莫多出海",
+    months: aprilToOctober,
+    season: "4–10 月通常较干。想住港镇再出海，优先留一整天做备用船期。",
+    styles: ["浮潜", "跳岛", "沙滩慢游", "吃逛"],
+    plays: [
+      { title: "帕达尔岛观景", text: "走台阶上观景台，看几道不同形状的海湾。预订时确认船团是否登岛。", map: "Padar Island viewpoint, Komodo" },
+      { title: "粉色沙滩与科莫多", text: "选船团时核对是否含粉色沙滩、向导和公园费用。看科莫多巨蜥随公园向导步行。", map: "Komodo National Park, Indonesia" },
+      { title: "纳闽巴霍海滨", text: "傍晚在港边散步，留一顿饭吃当地鱼和鱿鱼。", map: "Kampung Ujung Seafood Market, Labuan Bajo" },
+    ],
+    itinerary: [
+      "飞科莫多机场，去港区放行李，海边吃晚饭。",
+      "预订整天拼船，游帕达尔岛、粉色沙滩及船方列明的登陆点。",
+      "看天气保留补船时间，或在港镇和近郊慢逛。",
+      "港边吃早餐，再去机场。",
+    ],
+    foods: [
+      { title: "港边现烤海鲜", text: "先问当天的鱼、虾和鱿鱼按份还是按重量收费，再选炭烤。" },
+      { title: "酸汤鱼 · Ikan Kuah Asam", text: "弗洛勒斯餐桌常见的清酸鱼汤，配上米饭和小菜。" },
+    ],
+    arrival: [
+      { title: "科莫多机场 LBJ 到港镇", text: "落地后坐机场车或酒店接驳前往镇上。第二天的船通常由港区乘船。" },
+      { title: "科莫多国家公园", text: "按运营方通知到指定码头集合。快艇日游和多晚船宿是不同预算。" },
+    ],
+    stays: [
+      { title: "港口和 Kampung Ujung 周边", text: "吃饭与集合同一区，适合天亮前出发的拼船团。", map: "Labuan Bajo Port, Flores" },
+      { title: "佩德海滩一带", text: "度假酒店较多，去港口集合需另外安排车。", map: "Pede Beach, Labuan Bajo" },
+    ],
+    costs: { lodging: [510, 1350], food: [300, 690], transport: [120, 380], activities: [650, 1800] },
+    budgetNote: "从科莫多机场算起，体验含一次日间拼船和公园收费预留；船宿、私人包船和深潜单列。实际包含项随船方确认。",
+    sources: [
+      { label: "印尼旅游部 · 纳闽巴霍与科莫多", url: tourism + "/id/id/destination/bali-nusa-tenggara/east-nusa-tenggara/labuan-bajo" },
+      { label: "印尼旅游部 · 港镇与出海路线", url: tourism + "/id/en/travel-ideas/adventure/catch-this-complete-itinerary-for-3-day-s-trip-to-labuan-bajo-komodo" },
+    ],
+    verified: itineraryCheckDate,
+  },
+  {
+    id: "bintan",
+    name: "民丹岛",
+    location: "印度尼西亚 · 廖内群岛",
+    tagline: "拉戈伊度假与红树林",
+    months: [3, 4, 5, 6, 7, 8, 9],
+    season: "春夏可多安排海滩和红树林。渡轮与水上活动随海况，先查当天运营通知。",
+    styles: ["沙滩慢游", "吃逛"],
+    plays: [
+      { title: "拉戈伊湾", text: "适合住海边后把第一天留给沙滩散步。出发前确认酒店与公共海滩的出入方式。", map: "Lagoi Bay, Bintan" },
+      { title: "塞本河红树林", text: "坐小船看河岸树林；也可在河边的高脚海鲜餐厅吃饭。", map: "Sungai Sebung Mangrove, Bintan" },
+      { title: "特里科拉海滩", text: "东海岸一段安静白沙和花岗岩海滩。适合安排半天，在渔村附近吃午餐。", map: "Trikora Beach, Bintan" },
+    ],
+    itinerary: [
+      "到北部渡轮码头，先去拉戈伊放行李。",
+      "在拉戈伊湾慢游，傍晚海边吃饭。",
+      "到东海岸看特里科拉，或改去塞本河做半日红树林船游。",
+      "海边吃早餐，按码头报到时间回程。",
+    ],
+    foods: [
+      { title: "高脚餐厅海鲜 · Kelong", text: "在水上餐厅点当日鱼虾，先看整条鱼、蟹的计价方式。" },
+      { title: "廖内鱼饼 · Otak-otak", text: "香料鱼糜包叶烤熟，适合在码头或路边小摊尝。" },
+    ],
+    arrival: [
+      { title: "拉戈伊 BBT 渡轮码头", text: "从新加坡丹那美拉看直达 Bandar Bentan Telani 的船。酒店接送通常需提前确认。" },
+      { title: "丹戎槟榔与东海岸", text: "经岛南的丹戎槟榔抵达也可入住市区。前往东岸沙滩宜预约用车。" },
+    ],
+    stays: [
+      { title: "拉戈伊", text: "北部度假区，靠近渡轮码头，适合把活动集中在酒店和海边。", map: "Lagoi, Bintan" },
+      { title: "特里科拉海岸", text: "住东岸更安静，就餐与接驳最好预先和住处确认。", map: "Trikora Beach, Bintan" },
+    ],
+    costs: { lodging: [700, 1850], food: [330, 800], transport: [180, 590], activities: [120, 570] },
+    budgetNote: "从民丹岛码头算起，新加坡等地跨境往返船票另计；高档度假村房价另查。",
+    sources: [
+      { label: "印尼旅游部 · 民丹岛及住宿区域", url: tourism + "/id/id/destination/sumatra/riau-islands/pulau-bintan" },
+      { label: "印尼旅游部 · 拉戈伊与特里科拉", url: tourism + "/id/en/travel-ideas/adventure/explore-6-sparkling-gems-at-bintan-island" },
+    ],
+    verified: itineraryCheckDate,
+  },
+  {
+    id: "batam",
+    name: "巴淡岛",
+    location: "印度尼西亚 · 廖内群岛",
+    tagline: "海鲜、海景桥与短假",
+    months: [3, 4, 5, 6, 7, 8, 9],
+    season: "全年可做城市短假，春夏可优先排海边活动。跨境周末住宿和船票宜先查。",
+    styles: ["沙滩慢游", "吃逛"],
+    plays: [
+      { title: "农沙海滩", text: "巴淡东北角的海滨度假带，适合散步或把半天留给酒店沙滩。", map: "Nongsa Beach, Batam" },
+      { title: "巴勒朗大桥", text: "从市区打车去桥边看海峡与岛屿，顺路安排一顿炭烤海鲜。", map: "Barelang Bridge, Batam" },
+      { title: "名古屋与港湾一带吃逛", text: "适合把小吃、传统糕点和海鲜餐馆串在同一下午。", map: "Nagoya, Batam" },
+    ],
+    itinerary: [
+      "抵达巴淡后住名古屋或港湾，在附近吃廖内面。",
+      "去农沙看海，按酒店设施安排一个海边下午。",
+      "看巴勒朗桥与海峡，回到市区吃海鲜。",
+      "买一份千层糕，有足够时间从所订码头返程。",
+    ],
+    foods: [
+      { title: "塔伦帕面 · Mie Tarempa", text: "廖内群岛风味的鱼味炒面，点餐时可问有无干炒和汤面。" },
+      { title: "本地海螺 · Gonggong", text: "海鲜餐厅可点清蒸海螺或问当天供应，搭辣椒蘸料。" },
+      { title: "香料千层糕 · Kue Lapis", text: "可在市区买小盒，适合作点心。" },
+    ],
+    arrival: [
+      { title: "巴淡中心轮渡码头", text: "新加坡部分班次到 Batam Centre，先核对出发码头、抵达点和印尼当地时间。" },
+      { title: "巴淡机场 BTH 与岛上交通", text: "也可以由印尼国内航班飞抵。从机场或轮渡站去农沙、市区可预约车。" },
+    ],
+    stays: [
+      { title: "名古屋或港湾", text: "餐馆和购物集中，适合首次短假，去农沙需用车。", map: "Nagoya, Batam" },
+      { title: "农沙", text: "偏海边度假。订房时核对酒店接驳和可用海滩。", map: "Nongsa, Batam" },
+    ],
+    costs: { lodging: [430, 1100], food: [270, 620], transport: [180, 500], activities: [80, 450] },
+    budgetNote: "从巴淡当地码头或机场算起，跨境往返船票另计，预算按普通住宿与半日出游。",
+    sources: [
+      { label: "巴淡管理局 · 大桥和农沙海滩", url: "https://bpbatam.go.id/about-batam/travel-destinations/" },
+      { label: "巴淡港务局 · 渡轮码头", url: "https://batamport.bpbatam.go.id/batam-centre/" },
+      { label: "印尼旅游部 · 巴淡美食", url: tourism + "/gb/en/travel-ideas/gastronomy/rekomendasi-kulineran-makanan-khas-batam-yang-wajib-dicoba" },
+    ],
+    verified: itineraryCheckDate,
+  },
+  {
+    id: "belitung",
+    name: "勿里洞岛",
+    location: "印度尼西亚 · 邦加勿里洞",
+    tagline: "花岗岩白沙滩与灯塔",
+    months: [4, 5, 6, 7, 8, 9],
+    season: "4–9 月可优先排北岸海滩。岛际小船出行看当天风浪。",
+    styles: ["浮潜", "跳岛", "沙滩慢游", "吃逛"],
+    plays: [
+      { title: "丹戎丁宜沙滩", text: "花岗岩巨石围出几个白沙海湾，适合傍晚沿岸走走。", map: "Tanjung Tinggi Beach, Belitung" },
+      { title: "丹戎格拉扬与冷古阿斯岛", text: "在丹戎格拉扬拼船去灯塔岛，订前核对海况、装备和登岛安排。", map: "Lengkuas Island, Belitung" },
+      { title: "丹戎潘丹老咖啡馆", text: "出海前后到小镇吃勿里洞面，配当地咖啡。", map: "Kong Djie Coffee, Tanjung Pandan" },
+    ],
+    itinerary: [
+      "飞丹戎潘丹，安排市区午餐和海边日落。",
+      "天气合适就从丹戎格拉扬出海，看灯塔和礁石。",
+      "去丹戎丁宜看花岗岩海湾，回镇上吃饭。",
+      "镇上喝咖啡，再去机场。",
+    ],
+    foods: [
+      { title: "勿里洞面 · Mie Belitung", text: "黄面配带虾香的浓汤和配料，适合作为到岛后的第一餐。" },
+      { title: "黄香料鱼汤 · Gangan", text: "当地鱼汤多用姜黄调味，可配白饭。" },
+      { title: "印尼炭烤鲜鱼 · Ikan Bakar", text: "在海鲜馆问当天的鲜鱼，选整条炭烤，点餐前问清是否按重量计价。喜欢甜口可以问有没有甜酱油烤法。" },
+    ],
+    arrival: [
+      { title: "丹戎潘丹机场 TJQ", text: "经印尼国内航线到 H.A.S. Hanandjoeddin 机场，再约车进城或往北岸。" },
+      { title: "北岸海滩之间", text: "城里到丹戎丁宜、丹戎格拉扬以预约汽车方便，岛间船在码头另订。" },
+    ],
+    stays: [
+      { title: "丹戎潘丹", text: "吃饭和返程方便，适合用一两天包车去海岸。", map: "Tanjung Pandan, Belitung" },
+      { title: "丹戎格拉扬", text: "更贴近海岸和跳岛码头，先确认晚上步行可达的餐饮。", map: "Tanjung Kelayang Beach, Belitung" },
+    ],
+    costs: { lodging: [420, 1050], food: [240, 580], transport: [200, 570], activities: [180, 620] },
+    budgetNote: "从丹戎潘丹机场算起；船费按拼船或两人分摊计划，私船上限可能更高。",
+    sources: [
+      { label: "印尼旅游部 · 勿里洞岛", url: tourism + "/gb/en/destination/sumatra/bangka-belitung-islands/belitung" },
+      { label: "印尼旅游部 · 海滩、灯塔与地方饮食", url: tourism + "/id/id/destination/sumatra/bangka-belitung-islands" },
+      { label: "印尼旅游部 · 丹戎潘丹与北岸海鲜馆", url: tourism + "/ph/en/travel-ideas/gastronomy/legendary-eateries-in-bangka-belitung" },
+    ],
+    verified: itineraryCheckDate,
+  },
+  {
+    id: "manado",
+    name: "美娜多与布纳肯",
+    location: "印度尼西亚 · 北苏拉威西",
+    tagline: "礁壁浮潜与城里海鲜",
+    months: [4, 5, 6, 7, 8, 9, 10],
+    season: "4–10 月可优先看出海日期。布纳肯礁壁有深水，选择适合自身水平的点位。",
+    styles: ["浮潜", "跳岛", "吃逛"],
+    plays: [
+      { title: "布纳肯海洋公园", text: "从美娜多拼船浮潜或选专业潜店。先问浅水入水点、随船向导和保护区费用。", map: "Bunaken National Marine Park, North Sulawesi" },
+      { title: "马拉拉扬海滨", text: "回到美娜多市区后，可沿海滨走走，傍晚再吃海鲜。", map: "Malalayang Beach Walk, Manado" },
+    ],
+    itinerary: [
+      "飞抵美娜多后住市区，沿海滨散步。",
+      "海况合适就从港口去布纳肯浮潜。",
+      "在市区吃早餐，去马拉拉扬海边；也可留作出海备用日。",
+      "吃一碗美娜多粥，再去机场。",
+    ],
+    foods: [
+      { title: "美娜多蔬菜粥 · Tinutuan", text: "米粥放当地蔬菜和南瓜，适合当早饭。" },
+      { title: "辣香烤鱼 · Ikan Bakar Rica", text: "本地海鲜配辣椒和香料，喜欢清淡可问酱料单放。" },
+    ],
+    arrival: [
+      { title: "美娜多机场 MDC 到市区", text: "从萨姆·拉图兰吉机场坐车进城；出海码头看所订运营方。" },
+      { title: "美娜多到布纳肯", text: "从美娜多一侧坐船，住岛上可请店家协助接驳，留足回岸时间。" },
+    ],
+    stays: [
+      { title: "美娜多市区海滨", text: "餐厅与去机场的车容易安排，去布纳肯适合选一日船。", map: "Manado waterfront, North Sulawesi" },
+      { title: "布纳肯岛", text: "适合多次下水。先问餐饮和船接是否包含在住宿价里。", map: "Bunaken Island, North Sulawesi" },
+    ],
+    costs: { lodging: [440, 1110], food: [240, 620], transport: [170, 530], activities: [270, 900] },
+    budgetNote: "从美娜多机场算起，按一次浮潜和基础保护区费用预留。住礁区、深潜或多次出海需另估。",
+    sources: [
+      { label: "印尼旅游部 · 美娜多与布纳肯", url: tourism + "/id/id/destination/sulawesi/north-sulawesi/manado---bunaken" },
+      { label: "印尼旅游部 · 北苏拉威西与地方美食", url: tourism + "/gb/en/travel-ideas/adventure/38-destinations-in-indonesia" },
+    ],
+    verified: itineraryCheckDate,
+  },
+  {
+    id: "raja-ampat",
+    name: "拉贾安帕特（四王群岛）",
+    location: "印度尼西亚 · 西南巴布亚",
+    tagline: "翡翠礁湖与海上民宿",
+    months: [1, 2, 3, 4, 10, 11, 12],
+    season: "约 10–4 月常用作出海规划期，实际由住宿或船方查风浪；不同海区条件各异。",
+    styles: ["浮潜", "跳岛", "沙滩慢游"],
+    plays: [
+      { title: "曼苏阿尔海峡一带浮潜", text: "从住处问适合当天条件的岸边或近海礁区，优先选配向导的短船程。", map: "Mansuar Island, Raja Ampat" },
+      { title: "皮艾内莫观景台", text: "典型喀斯特海湾。优先拼船，先核对航程、费用和天气。", map: "Piaynemo Viewpoint, Raja Ampat" },
+      { title: "阿尔博雷克村", text: "如果拼船已经安排近海停靠，可顺路走村庄栈道，给浮潜留足时间。", map: "Arborek Village, Raja Ampat" },
+    ],
+    itinerary: [
+      "早到索龙再转渡轮到瓦伊赛，按住宿安排乘船去北部住处。",
+      "选一个近海浮潜点，下午留在住处看日落。",
+      "海况合适则拼船看皮艾内莫，可搭配一处浮潜停靠。",
+      "早船返回瓦伊赛、再到索龙；衔接不上就多留一晚。",
+    ],
+    foods: [
+      { title: "民宿家常鱼饭", text: "离岛常围绕住宿用餐，订房时确认三餐和饮用水是否包含。" },
+      { title: "西米糊配酸汤鱼 · Papeda", text: "可在索龙或瓦伊赛找巴布亚家常菜，进岛前可补充零食。" },
+    ],
+    arrival: [
+      { title: "索龙机场 SOQ 到瓦伊赛", text: "从索龙机场先打车到客运码头，再坐船到瓦伊赛。晚班航班可能需要在索龙住一夜。" },
+      { title: "瓦伊赛到离岛住处", text: "提前约民宿船并对好渡轮班次。北部和米苏尔距离远，4 天优先只选一片海域。" },
+    ],
+    stays: [
+      { title: "曼苏阿尔或克里", text: "适合礁区浮潜和从住宿拼船。核对房价是否含三餐、接驳和装备。", map: "Kri Island, Raja Ampat" },
+      { title: "瓦伊赛", text: "方便接渡轮，也可做短住中转，住镇上出海的航程更长。", map: "Waisai, Raja Ampat" },
+    ],
+    costs: { lodging: [850, 1950], food: [120, 450], transport: [420, 1250], activities: [650, 2100] },
+    budgetNote: "从索龙机场算起。住宿按可能含正餐的民宿，餐饮项只留补充消费。船接、一次拼船及保护区费用已预留，私人包船、深潜与索龙机票单列。",
+    sources: [
+      { label: "印尼旅游部 · 四王群岛抵达和玩法", url: tourism + "/id/id/travel-ideas/marine/ke-raja-ampat-inspirasi-perjalanan-untuk-liburan-ke-surga-di-timur-indonesia" },
+      { label: "四王群岛民宿信息中心 · 渡轮和接驳", url: "https://www.stayrajaampat.com/ultimate-raja-ampat-guide/information/raja-ampat-homestay-information-center/" },
+    ],
+    verified: itineraryCheckDate,
+  },
+];

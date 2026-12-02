@@ -1,0 +1,98 @@
+export const myVnVisuals = {
+  semporna: {
+    play: { index: 1, title: '马布岛', photo: 'semporna', brief: ['登高看泻湖，再择地浮潜', '马布和卡帕莱适合排同日'] },
+    food: { index: 0, title: '清蒸鱼', photo: 'v-mv-steamed-fish', brief: ['按斤问价，再选做法', '出海前吃一碗热汤面'], where: ['仙本那镇码头周边海鲜店', '镇上早餐店或茶室'] },
+    stay: { index: 1, title: '马布岛住宿', photo: 'semporna', brief: ['赶早船和在镇上吃饭方便', '多留一天海边，先问船班'] },
+    transport: { title: '斗湖机场到马布岛', steps: ['斗湖机场 TWU', '乘预约车到仙本那镇', '前往酒店指定码头', '乘酒店安排的船', '抵达马布岛住宿'], brief: ['晚班机先确认接送', '酒店确认上岛与回程船'] },
+  },
+  'kota-kinabalu': {
+    play: { index: 0, photo: 'kota-kinabalu', brief: ['傍晚到沙滩看落日', '从市区码头搭船跳岛', '安排半天逛街吃饭'] },
+    food: { index: 1, title: '奶油虾', photo: 'v-mv-butter-prawn', brief: ['可选汤面或干拌配汤', '一碗鱼杂粉或一盘奶油虾'], where: ['亚庇市区或丽都一带的沙巴面馆', '鱼杂米粉店或市区海鲜餐厅'] },
+    stay: { index: 1, photo: 'kota-kinabalu', brief: ['步行吃饭，近市区码头', '傍晚看海，住处节奏慢'] },
+    transport: { title: '亚庇机场到丹绒亚路', steps: ['亚庇机场 BKI', '在机场上车或搭酒店接驳', '直达丹绒亚路住宿'], brief: ['拖行李可预约接送', '出海先核对回程船'] },
+  },
+  langkawi: {
+    play: { index: 0, photo: 'langkawi', brief: ['傍晚看海，顺路吃晚餐', '坐船穿过红树林水道', '天晴时上山看岛屿'] },
+    food: { index: 1, title: '椰浆饭', photo: 'v-mv-nasi-lemak', brief: ['选当天鲜鱼再上烤炉', '配参巴、花生和小鱼干'], where: ['珍南或瓜镇的马来烤鱼店', '早餐摊或当晚营业的夜市'] },
+    stay: { index: 0, title: '珍南海滩住宿', photo: 'langkawi', brief: ['沙滩与餐厅步行可达', '靠近码头和本地餐馆'] },
+    transport: { title: '兰卡威机场到珍南海滩', steps: ['兰卡威机场 LGK', '乘网约车或出租车', '到珍南海滩住宿'], brief: ['核对住处的落客点', '景点分散可分天用车'] },
+  },
+  penang: {
+    play: { index: 0, photo: 'penang', brief: ['街巷、姓氏桥和小吃摊', '去北岸散步看海', '晴天上山看乔治市'] },
+    food: { index: 0, photo: 'v-mv-char-kway-teow', brief: ['现炒粿条趁热吃', '一个酸鲜，一个冰甜'], where: ['乔治市熟食中心或咖啡店摊档', '老城美食街或熟食中心'] },
+    stay: { index: 0, photo: 'penang', brief: ['步行探店，晚归方便', '沙滩酒店多，往返老城要车'] },
+    transport: { title: '槟城机场到乔治市', steps: ['槟城机场 PEN', '乘巴士或预约汽车', '到乔治市旧城区住宿'], brief: ['住北岸可直接叫车', '周末回城预留路程'] },
+  },
+  redang: {
+    play: { index: 0, photo: 'v-mv-redang-resort-aerial', brief: ['沿白沙湾走，浪小再入水', '核对装备与下水安排'] },
+    food: { index: 1, photo: 'v-mv-keropok-lekor', brief: ['出发前核对套餐含几餐', '鱼肉炸饼趁热吃'], where: ['岛上酒店餐厅', '瓜拉登嘉楼或码头周边小吃摊'] },
+    stay: { index: 0, photo: 'v-mv-redang-resort-aerial', brief: ['吃住和集合点更集中', '海湾较安静，交通靠酒店'] },
+    transport: { title: '瓜拉登嘉楼机场到大沙滩', steps: ['瓜拉登嘉楼机场 TGG', '乘车到订单指定码头', '确认是 Merang 或 Shahbandar', '搭酒店安排的船', '到大沙滩附近住处'], brief: ['分清两座上船码头', '确认船票是否含在房价'] },
+  },
+  perhentian: {
+    play: { index: 0, photo: 'v-mv-perhentian-long-beach', brief: ['白天玩水，傍晚在岸边散步', '两岛找合适的浮潜点'] },
+    food: { index: 0, title: '椰浆饭', photo: 'v-mv-nasi-lemak', brief: ['早餐或上船前都方便', '晚餐可选咖喱或烤海鲜'], where: ['岛上民宿餐厅或瓜拉勿述早餐摊', '岛上沙滩边的餐馆'] },
+    stay: { index: 0, title: '小停泊岛长滩住宿', photo: 'v-mv-perhentian-long-beach', brief: ['长滩热闹，珊瑚湾较静', '度假村多，适合一家人'] },
+    transport: { title: '哥打巴鲁机场到小停泊岛长滩', steps: ['哥打巴鲁机场 KBR', '乘车到瓜拉勿述码头', '乘快船到小停泊岛', '在长滩约定下船点靠岸', '步行到住宿'], brief: ['先核对末班快船', '票上写清住宿海湾'] },
+  },
+  tioman: {
+    play: { index: 0, photo: 'v-mv-tioman-air-batang', brief: ['看西岸潮水与渔村', '东岸沙滩适合慢住', '问潜店当天海况'] },
+    food: { index: 0, title: '椰浆饭', photo: 'v-mv-nasi-lemak', brief: ['村里早餐选椰浆饭', '参巴有辣度，可先问'], where: ['刁曼岛村里的小餐馆或早餐摊', '村里的海鲜餐馆'] },
+    stay: { index: 0, title: 'ABC 村住宿', photo: 'v-mv-tioman-air-batang', brief: ['村里找潜店和简餐', '东岸清静，需安排接驳'] },
+    transport: { title: '丰盛港到 ABC 村', steps: ['陆路到丰盛港 Mersing', '前往船票指定码头', '搭停靠 ABC 村的渡轮', '下船步行到住宿'], brief: ['跟着船票去正确码头', '酒店确认下船村名'] },
+  },
+  desaru: {
+    play: { index: 0, photo: 'desaru', brief: ['早晚散步，白天留给海边', '亲子可安排大半天', '在渔镇吃一顿海鲜'] },
+    food: { index: 1, photo: 'v-mv-laksa-johor', brief: ['先看当天渔获再点菜', '鱼汁和意面搭着吃'], where: ['双溪令吉镇的海鲜餐厅', '柔佛本地马来熟食店'] },
+    stay: { index: 0, title: '迪沙鲁海岸度假区', photo: 'desaru', brief: ['度假酒店靠近海边活动', '镇上住宿便于开车外出'] },
+    transport: { title: '士乃机场到迪沙鲁度假区', steps: ['士乃机场 JHB', '搭酒店接送或在机场取车', '经陆路到迪沙鲁海岸', '入住度假区'], brief: ['提前安排回程用车', '从新加坡来先查船班'] },
+  },
+  'da-nang': {
+    play: { index: 0, photo: 'da-nang', brief: ['看日出，沿岸走一段', '半岛看海，顺路游寺', '下午逛会安，入夜看灯笼'] },
+    food: { index: 2, photo: 'v-mv-bun-cha-ca', brief: ['宽粉配香草和少量汤汁', '粗面配肉片和脆片', '鱼饼配热汤和米粉'], where: ['岘港市区的广南面专门店', '会安古城面摊或市场熟食档', '岘港城里的鱼饼米粉早餐店'] },
+    stay: { index: 0, photo: 'da-nang', brief: ['清晨到沙滩，餐馆也多', '可选古城散步或安邦看海'] },
+    transport: { title: '岘港机场到美溪海滩', steps: ['岘港机场 DAD', '搭网约车或出租车', '到美溪海滩住处'], brief: ['注意海边与韩江边落客点', '会安夜游先约返程车'] },
+  },
+  'nha-trang': {
+    play: { index: 0, photo: 'nha-trang', brief: ['沿海岸散步或晨泳', '半日出海看海况再定', '在占婆塔了解当地历史'] },
+    food: { index: 0, photo: 'v-mv-bun-cha-ca', brief: ['鱼饼与米粉加一点香草', '烤肉配米纸和蔬菜自己卷'], where: ['芽庄市区的米粉早餐店', '芽庄市区烤肉卷专门店'] },
+    stay: { index: 0, photo: 'nha-trang', brief: ['近长滩，吃饭出海方便', '住度假酒店，进城要车'] },
+    transport: { title: '金兰机场到芽庄陈富路', steps: ['金兰机场 CXR', '乘机场接驳或预约车', '北上芽庄市区', '到陈富路住宿'], brief: ['分清金兰度假区与市区', '出海确认酒店接客点'] },
+  },
+  'phu-quoc': {
+    play: { index: 0, photo: 'v-mv-phu-quoc-long-beach', brief: ['日落前找一段西岸沙滩', '由南部出海看小岛', '逛市场，尝海鲜和鱼露'] },
+    food: { index: 1, title: '烤鱿鱼', photo: 'v-mv-grilled-squid', brief: ['粉与鲜料现场下锅', '问清海鲜分量和计价'], where: ['阳东镇的 Bún Quậy 专门店', '阳东夜市或本地海鲜店'] },
+    stay: { index: 0, title: '长滩周边住宿', photo: 'v-mv-phu-quoc-long-beach', brief: ['吃饭方便，能走到海边', '近南部码头和沙滩'] },
+    transport: { title: '富国岛机场到长滩北段', steps: ['富国岛机场 PQC', '乘网约车或酒店接驳', '往西岸长滩北段', '抵达住宿'], brief: ['南北两端路线不同', '安泰出海确认接送范围'] },
+  },
+  'mui-ne': {
+    play: { index: 1, photo: 'mui-ne', brief: ['清晨去沙丘避开正午热', '早到岸边看渔船归港', '先问风况再定体验'] },
+    food: { index: 0, photo: 'v-mv-bun-cha-ca', brief: ['早饭吃鱼饼米粉', '先问重量，选烤制做法'], where: ['潘切市区的米粉店或早餐摊', '美奈渔港周边海鲜餐厅'] },
+    stay: { index: 0, photo: 'v-mv-mui-ne-ham-tien', brief: ['沿海岸住，近吃饭和水上活动', '本地吃食多，去海边需车'] },
+    transport: { title: '胡志明市到咸进海岸', steps: ['胡志明市', '搭大巴、小巴或包车', '到潘切／美奈海岸一带', '下车入住咸进海岸'], brief: ['多数情况走公路更直接', '沙丘行程约好返程车'] },
+  },
+  'quy-nhon': {
+    play: { index: 0, photo: 'quy-nhon', brief: ['看蓝湾，先查入湾接驳', '天气好再走海崖步道', '住市区可随时看海'] },
+    food: { index: 0, photo: 'v-mv-bun-cha-ca', brief: ['海鱼制饼，配一碗米粉', '小虾连着米浆煎到脆'], where: ['归仁市区鱼饼米粉早餐小店', '市区卖跳虾煎饼的街边小店'] },
+    stay: { index: 0, photo: 'v-mv-quy-nhon-promenade', brief: ['餐厅和城市海滩都好到', '更接近出海点，夜里安静'] },
+    transport: { title: '符吉机场到归仁城市海滩', steps: ['符吉机场 UIH', '乘机场接驳或预约车', '到归仁市区', '入住城市海滩周边'], brief: ['住渔村先问接送范围', '看海况定走海路或陆路'] },
+  },
+  'vung-tau': {
+    play: { index: 0, photo: 'vung-tau', brief: ['在开阔海滩慢走', '沿海滨街看夕阳', '走台阶看半岛海岸'] },
+    food: { index: 0, photo: 'v-mv-banh-khot', brief: ['小煎饼裹生菜蘸鱼露', '适合几个人一起点'], where: ['头顿市区卖 Bánh Khọt 的小店', '头顿本地火锅海鲜餐馆'] },
+    stay: { index: 0, photo: 'vung-tau', brief: ['出门就是长滩', '沿海滨路逛街吃饭'] },
+    transport: { title: '胡志明市到头顿后滩', steps: ['胡志明市', '搭大巴、小巴或预约车', '到头顿半岛', '在后滩住处下车'], brief: ['想搭客轮先查当日班次', '前后滩间可叫短程车'] },
+  },
+  'con-dao': {
+    play: { index: 2, title: '昆山镇', photo: 'v-mv-con-son-town', brief: ['到机场西侧看安静海湾', '徒步或海上活动先查开放', '散步看街景和历史遗址'] },
+    food: { index: 0, title: '烤鱼', photo: 'v-mv-vn-grilled-fish', brief: ['看当天渔获，问清做法', '早饭可点一碗鱼汤粉'], where: ['昆山镇海滨附近的海鲜餐馆', '昆山镇市场周边早餐摊'] },
+    stay: { index: 0, title: '昆山镇住宿', photo: 'v-mv-con-son-town', brief: ['吃饭、海边散步都方便', '想泡酒店可选较安静海湾'] },
+    transport: { title: '昆岛机场到昆山镇', steps: ['昆岛机场 VCS', '搭酒店接送或出租车', '沿岛上道路进昆山镇', '到海滨住处'], brief: ['先查昆岛航段并订车', '大陆船班以运营方为准'] },
+  },
+  'ha-long': {
+    play: { index: 0, photo: 'ha-long', brief: ['白天坐船看石灰岩小岛', '从吉婆镇去兰夏湾', '给岛上步道留半天'] },
+    food: { index: 0, photo: 'v-mv-cha-muc', brief: ['热吃能尝到鱿鱼的弹劲', '海鲜上桌前问计价方式'], where: ['下龙市市场或早餐摊', '下龙市或吉婆镇海鲜餐馆'] },
+    stay: { index: 1, photo: 'v-mv-cat-ba-town', brief: ['住白斋对接下龙游船', '住吉婆镇方便去兰夏湾'] },
+    transport: { title: '河内机场到吉婆镇', steps: ['河内机场 HAN', '预约去吉婆的公路联运', '到联运票指定码头', '搭渡轮上吉婆岛', '继续乘接驳车到吉婆镇'], brief: ['去吉婆要确认渡轮联运', '出海按票找正确码头'] },
+  },
+};

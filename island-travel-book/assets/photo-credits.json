@@ -1,0 +1,1173 @@
+[
+  {
+    "id": "hero",
+    "location": "泰国皮皮群岛玛雅湾",
+    "author": "smmohsinnaseem",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Longtail_Boat_At_Maya_Bay%2C_Krabi%2C_Thailand.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "semporna",
+    "location": "仙本拿马布岛",
+    "author": "johnjodeery",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mabul_Island_-_Borneo.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "location": "清蒸鱼",
+    "author": "Apeach316",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Homemade_steamed_fish_in_dinner.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "title": "Homemade steamed fish in dinner.jpg",
+    "id": "v-mv-steamed-fish",
+    "changes": "缩放并转为 WebP，页面按版式裁切。"
+  },
+  {
+    "id": "kota-kinabalu",
+    "location": "亚庇丹绒亚路海滩",
+    "author": "Cerevisae",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tanjung_Aru_beach_sunset_view.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "location": "马来西亚奶油虾",
+    "author": "DTW",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Butter_Prawns_Batu_Ferringhi.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Butter Prawns Batu Ferringhi.JPG",
+    "id": "v-mv-butter-prawn",
+    "changes": "缩放并转为 WebP，页面按版式裁切。"
+  },
+  {
+    "id": "phuket",
+    "location": "普吉岛卡塔海滩",
+    "author": "Radek Kucharski",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kata_Beach1.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-th-khanom-jeen",
+    "location": "鱼咖喱米线",
+    "author": "Mattes",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Khanom_Jeen_Nam_Yaa.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-th-phuket-town",
+    "location": "普吉老城",
+    "author": "Pranshi",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/yellow-colonial-building-in-phuket-old-town-30847919/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "boracay",
+    "location": "长滩岛白沙滩",
+    "author": "Ray in Manila",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:White_Beach%2C_Boracay.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-pk-halo-halo",
+    "location": "菲律宾刨冰 Halo-halo",
+    "author": "bingbing",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Halo_halo1.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。",
+    "title": "Halo halo1.jpg"
+  },
+  {
+    "id": "v-pk-boracay-shore",
+    "location": "菲律宾长滩岛白沙滩日落",
+    "author": "Coleen Navarro",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/stunning-sunset-at-white-beach-boracay-island-37811486/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "缩放、裁切并转为 WebP。",
+    "title": "Stunning Sunset at White Beach, Boracay Island"
+  },
+  {
+    "id": "bali",
+    "location": "巴厘岛乌鲁瓦图海崖",
+    "author": "Jorge Franganillo",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Uluwatu_Temple_%2849813856182%29.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-i-babi",
+    "location": "巴厘岛乌布烤乳猪",
+    "author": "Alex Anderson",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Babi_Guling_-_Roasted_Suckling_Pig.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-i-ubud",
+    "location": "乌布王宫前街区",
+    "author": "Fabio Achilli",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monkey_Forest_Road_infront_of_Ubud_Palace,_Ubud,_Bali_(15196028025).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "langkawi",
+    "location": "兰卡威珍南海滩",
+    "author": "Khairil Yusof",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pantai_Cenang%2C_Langkawi%2C_Malaysia.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "location": "椰浆饭",
+    "author": "Charles Haynes",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nasi_Lemak_%288654151798%29.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "title": "Nasi Lemak (8654151798).jpg",
+    "id": "v-mv-nasi-lemak",
+    "changes": "缩放并转为 WebP，页面按版式裁切。"
+  },
+  {
+    "id": "penang",
+    "location": "槟城乔治市姓周桥",
+    "author": "philip.mallis",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:View_looking_north_from_Chew_Jetty_in_George_Town%2C_Penang_-_53829025327.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "location": "槟城乔治市炒粿条",
+    "author": "Shoestring",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Char_Kway_Teow%2C_Georgetown%2C_Penang%2C_Malaysia.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Char Kway Teow, Georgetown, Penang, Malaysia.JPG",
+    "id": "v-mv-char-kway-teow",
+    "changes": "缩放并转为 WebP，页面按版式裁切。"
+  },
+  {
+    "id": "redang",
+    "location": "热浪岛海岸航拍",
+    "author": "rafaelutza | journeytoplaces.com",
+    "license": "CC0 1.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Redang_Island%2C_Kuala_Terengganu%2C_Malaysia_%28Unsplash%29.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "location": "热浪岛海滨度假区航拍",
+    "author": "Aiman Bahrin",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/tropical-beach-resort-on-redang-island-pREg3FwzmDY",
+    "licenseUrl": "https://unsplash.com/license",
+    "title": "Tropical beach resort on Redang Island",
+    "id": "v-mv-redang-resort-aerial",
+    "changes": "缩放并转为 WebP，页面按版式裁切。"
+  },
+  {
+    "location": "登嘉楼鱼肉炸饼",
+    "author": "didiz rushdi",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Keropok_lekor_in_Terengganu%2C_Malaysia.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "title": "Keropok lekor in Terengganu, Malaysia.jpg",
+    "id": "v-mv-keropok-lekor",
+    "changes": "缩放并转为 WebP，页面按版式裁切。"
+  },
+  {
+    "id": "perhentian",
+    "location": "停泊群岛小停泊岛海岸",
+    "author": "© Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Perhentian_Islands%2C_Coastline%2C_Malaysia.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "location": "小停泊岛长滩",
+    "author": "© Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "url": "https://theatlasodyssey.com/destinations/perhentian-islands/",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "Perhentian Kecil, Malaysia, Tropical beach.jpg",
+    "id": "v-mv-perhentian-long-beach",
+    "changes": "缩放并转为 WebP，页面按版式裁切。"
+  },
+  {
+    "id": "tioman",
+    "location": "刁曼岛",
+    "author": "Jorge Cancela",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pulau_Tioman.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "location": "刁曼岛 ABC 村码头",
+    "author": "Jake.sparrow22",
+    "license": "公有领域",
+    "url": "https://commons.wikimedia.org/wiki/File:The_view_from_Air_Batang_Bay_jetty%2C_Tioman.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "The view from Air Batang Bay jetty, Tioman.jpg",
+    "id": "v-mv-tioman-air-batang",
+    "changes": "缩放并转为 WebP，页面按版式裁切。"
+  },
+  {
+    "id": "desaru",
+    "location": "迪沙鲁海滩",
+    "author": "Chongkian",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Desaru_Beach.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "location": "柔佛叻沙",
+    "author": "OreosDippedwithMilk",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Laksa_Johor_Roza_Roslan_2.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Laksa Johor Roza Roslan 2.jpg",
+    "id": "v-mv-laksa-johor",
+    "changes": "裁切并缩放为 WebP。"
+  },
+  {
+    "id": "krabi",
+    "location": "甲米莱利海滩",
+    "author": "© Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Railay%2C_Krabi%2C_Thailand.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-th-gaeng-som",
+    "location": "南泰酸辣鱼咖喱",
+    "author": "Takeaway",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kaeng_som_pla_sapparot.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "koh-samui",
+    "location": "苏梅岛查汶海滩",
+    "author": "Fabio Achilli",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Koh_Samui%2C_Chaweng_Beach_%286217280203%29.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "pattaya",
+    "location": "芭提雅海滩",
+    "author": "Radek Kucharski",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pattaya_beach_%2851933443954%29.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-th-truth",
+    "location": "芭提雅真理寺",
+    "author": "KE PHUAH 潘国荣",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/sanctuary-of-truth-museum-under-blue-sky-13099696/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-th-thai-seafood-rice",
+    "location": "芭提雅泰式虾炒饭",
+    "author": "PattayaPatrol",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:DFC_5103_Shrimp_fried_rice_served_with_lime_sliced_cucumber_and_a_side_of_spicy_chili_sauce_-_a_classic_Thai_comfort_dish_from_Pattaya.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "phi-phi",
+    "location": "大皮皮岛通赛湾",
+    "author": "Dan Voican",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/drone-shot-of-ton-sai-beach-in-koh-phi-phi-krabi-thailand-14573822/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "koh-lanta",
+    "location": "兰塔岛海滩",
+    "author": "Jens-Petter Salvesen",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ko_Lanta_Beach.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-th-lanta-old-town",
+    "location": "兰塔老镇",
+    "author": "Lisa van Vliet",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/houses-on-stilts-line-the-coast-by-lush-mountains-GRJPMUeV6DU",
+    "licenseUrl": "https://unsplash.com/license",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-th-banana-roti",
+    "location": "泰式香蕉煎饼",
+    "author": "Gerald Enright",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/street-food-making-banana-roti-in-bangkok-40845111/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-th-lanta-klong-nin",
+    "location": "兰塔岛孔宁海滩",
+    "author": "Fabio Achilli",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Klong_Nin_Beach%2C_Koh_Lanta.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "koh-phangan",
+    "location": "帕岸岛海滩",
+    "author": "Tom Lorber",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/scenic-view-of-tropical-beach-in-koh-phangan-32107700/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-th-thong-nai-pan",
+    "location": "帕岸岛通奈潘湾",
+    "author": "Fabio Achilli",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Koh_Phangan%2C_Tong_Nai_Pan_Yai_Beach_%286218202508%29.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-th-khanom-krok",
+    "location": "泰式椰奶小饼",
+    "author": "PattayaPatrol",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:DFC_0023_Golden-brown_Thai_coconut_pancakes_khanom_krok_served_in_small_green_banana-leaf_cups_fresh_from_the_griddle.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "koh-tao",
+    "location": "龟岛海岸",
+    "author": "mirthe diender",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/aerial-view-of-clear-waters-in-ko-tao-thailand-29496454/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-th-nang-yuan",
+    "location": "南园岛观景台",
+    "author": "Darren Lawrence",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/shirtless-man-sitting-on-a-rock-3417733/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-th-pad-thai",
+    "location": "泰式鲜虾炒粉",
+    "author": "Sai Kuen Leung",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/delicious-thai-shrimp-pad-thai-with-fresh-ingredients-31029750/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-th-sairee",
+    "location": "龟岛塞利海滩",
+    "author": "Fabio Achilli",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sairee_Beach%2C_Koh_Tao_%2848114225568%29.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "khao-lak",
+    "location": "考拉海滩",
+    "author": "Tim Raudies",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/aerial-view-of-people-surfing-on-sea-waves-during-daytime-suwYX0aYvME",
+    "licenseUrl": "https://unsplash.com/license",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-th-similan",
+    "location": "斯米兰群岛",
+    "author": "Valeria Hutter",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/a-white-sandy-beach-with-clear-blue-water-iV22dF55NEw",
+    "licenseUrl": "https://unsplash.com/license",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-th-bang-niang",
+    "location": "考拉班娘夜市",
+    "author": "Laura Meinhardt",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/vibrant-nighttime-market-in-khao-lak-thailand-28461835/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "hua-hin",
+    "location": "华欣公共海滩",
+    "author": "Ian Gratton",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hua_Hin_public_beach_%288288352985%29.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-th-mango-sticky-rice",
+    "location": "泰式芒果糯米饭",
+    "author": "Tamba Budiarsana",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/traditional-thai-mango-sticky-rice-dessert-37107823/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "koh-chang",
+    "location": "象岛白沙滩",
+    "author": "nakhon100",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:White_Sand_Beach%2C_Koh_Chang_%283690334984%29.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-th-yum-talay",
+    "location": "泰式海鲜沙拉",
+    "author": "PattayaPatrol",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:DZ3_1105_Fresh_Thai_seafood_salad_-_tender_squid_and_prawns_tossed_with_cherry_tomatoes_herbs_and_zesty_chili_dressing.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "koh-lipe",
+    "location": "丽贝岛海岸",
+    "author": "WIL",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Koh_Lipe_%2837153463951%29.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-th-sunrise-lipe",
+    "location": "丽贝岛日出海滩",
+    "author": "WIL",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Koh_Lipe_Sunrise_%2836192202034%29.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "da-nang",
+    "location": "岘港美溪海滩",
+    "author": ". Ray in Manila",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:My_Khe_Beach%2C_Da_Nang%2C_Vietnam.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "location": "越南鱼饼米粉",
+    "author": "Phương Huy",
+    "license": "公有领域",
+    "url": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3_c%C3%A1%2C_th%C3%A1ng_8_n%C4%83m_2018.JPG",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "Bún chả cá, tháng 8 năm 2018.JPG",
+    "id": "v-mv-bun-cha-ca",
+    "changes": "缩放并转为 WebP，页面按版式裁切。"
+  },
+  {
+    "id": "nha-trang",
+    "location": "芽庄海滩",
+    "author": "Jeong seolah",
+    "license": "CC0 1.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nha_trang_beach.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "phu-quoc",
+    "location": "富国岛白沙滩",
+    "author": "Prince Roy",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bai_Sao_Beach.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "location": "富国岛长滩日落",
+    "author": "Alexey Komarov",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sunset_on_the_Long_Beach_in_Phu_Quoc_Island%2C_Vietnam%2C_5_March_2019.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Sunset on the Long Beach in Phu Quoc Island, Vietnam, 5 March 2019.jpg",
+    "id": "v-mv-phu-quoc-long-beach",
+    "changes": "以公开授权版本缩放为 WebP。"
+  },
+  {
+    "location": "炭烤鱿鱼",
+    "author": "Anna Guerrero",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/squid-being-barbecued-on-grill-3276125/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "title": "Squid Being Barbecued on Grill",
+    "id": "v-mv-grilled-squid",
+    "changes": "裁切并缩放为 WebP。"
+  },
+  {
+    "id": "mui-ne",
+    "location": "美奈渔村",
+    "author": "Michel Coutty",
+    "license": "公有领域",
+    "url": "https://commons.wikimedia.org/wiki/File:Mui_Ne_fishing_village.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "location": "美奈咸进海岸沙滩",
+    "author": "jetsun",
+    "license": "CC BY-SA 3.0",
+    "url": "https://greetingsfromvietnam.com/beaches/en/mui-ne/",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "Hàm Tiến — Mũi Né",
+    "id": "v-mv-mui-ne-ham-tien",
+    "changes": "缩放并转为 WebP，页面按版式裁切。"
+  },
+  {
+    "id": "quy-nhon",
+    "location": "归仁奇科海滩",
+    "author": "Pulencio",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nhon_Ly%2C_Quy_Nhon%2C_Vietnam_%2853001404016%29.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "location": "归仁城市海滩步道",
+    "author": "VeeWin",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Quy_Nhon_Beach_Promenade.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Quy Nhon Beach Promenade.jpg",
+    "id": "v-mv-quy-nhon-promenade",
+    "changes": "缩放并转为 WebP，页面按版式裁切。"
+  },
+  {
+    "id": "vung-tau",
+    "location": "头顿后滩近婆岛",
+    "author": "Willyvu",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E1%BA%A2nh_%C4%91%E1%BA%B9p_V%C5%A9ng_T%C3%A0u_-_Bi%E1%BB%83n_b%C3%A3i_sau_-_G%E1%BA%A7n_H%C3%B2n_B%C3%A0.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "location": "越南虾米浆煎饼",
+    "author": "terence",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_kh%E1%BB%8Dt.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Bánh khọt.jpg",
+    "id": "v-mv-banh-khot",
+    "changes": "缩放并转为 WebP，页面按版式裁切。"
+  },
+  {
+    "id": "con-dao",
+    "location": "昆岛沿海公路",
+    "author": "Lam Tr Th",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:C%C3%B4n_%C4%90%E1%BA%A3o%2C_B%C3%A0_R%E1%BB%8Ba_-_V%C5%A9ng_T%C3%A0u%2C_Vietnam_-_panoramio_%2810%29.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "采用 VietnamDiving.com 发布的授权版本，裁切并缩放。"
+  },
+  {
+    "location": "昆岛昆山镇",
+    "author": "Tuderna",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Th%E1%BB%8B_tr%E1%BA%A5n_C%C3%B4n_%C4%90%E1%BA%A3o_-_panoramio_%281%29.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "title": "Thị trấn Côn Đảo - panoramio (1).jpg",
+    "id": "v-mv-con-son-town",
+    "changes": "缩放并转为 WebP，页面按版式裁切。"
+  },
+  {
+    "location": "炭烤鱼与鲜虾（菜式参考）",
+    "author": "Julia Filirovska",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/charcoal-grilled-fish-8250365/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "title": "Charcoal Grilled Fish",
+    "id": "v-mv-vn-grilled-fish",
+    "changes": "缩放并转为 WebP，页面按版式裁切。"
+  },
+  {
+    "id": "ha-long",
+    "location": "下龙湾石灰岩海景",
+    "author": "David Stanley",
+    "license": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Submerged_Karst_Landscape.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "location": "下龙湾炸鱿鱼饼",
+    "author": "Hoangkid (Đặng Thái Hoàng)",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ch%E1%BA%A3_m%E1%BB%B1c.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Chả mực.jpg",
+    "id": "v-mv-cha-muc",
+    "changes": "缩放并转为 WebP，页面按版式裁切。"
+  },
+  {
+    "location": "吉婆镇港湾",
+    "author": "Quang Nguyen Vinh",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/barrels-standing-on-a-shore-in-cat-ba-town-cat-ba-island-vietnam-6876897/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "title": "Barrels Standing on a Shore in Cat Ba Town, Cat Ba Island, Vietnam",
+    "id": "v-mv-cat-ba-town",
+    "changes": "缩放并转为 WebP，页面按版式裁切。"
+  },
+  {
+    "id": "lombok",
+    "location": "吉利艾尔岛海滩",
+    "author": "Paula QC",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Playa_Gili_Air.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Playa Gili Air",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-i-taliwang",
+    "location": "龙目岛马塔兰塔利旺烤鸡",
+    "author": "Midori",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ayam_bakar_khas_Taliwang.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "labuan-bajo",
+    "location": "科莫多国家公园帕达尔岛",
+    "author": "Eterna Media",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/breathtaking-aerial-view-of-padar-island-33265886/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "title": "Breathtaking Aerial View of Padar Island",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-i-grilled-fish",
+    "location": "炭火烤鱼",
+    "author": "Bert Christiaens",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/a-fish-on-a-grill-15510263/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "裁切、缩放并转为 WebP。"
+  },
+  {
+    "id": "v-i-labuan-harbor",
+    "location": "纳闽巴霍港湾",
+    "author": "Farida Tania",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/coastal-town-with-boats-and-green-hills-under-cloudy-sky-LBvTslj5TfU",
+    "licenseUrl": "https://unsplash.com/license",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "bintan",
+    "location": "民丹岛特里科拉海滩",
+    "author": "Adamina",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Trikora_Beach.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Trikora Beach",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "batam",
+    "location": "巴淡岛巴勒朗大桥",
+    "author": "Soham Banerjee",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Barelang_Bridge,_Batam.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Barelang Bridge, Batam",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-i-lapis",
+    "location": "印尼香料千层糕",
+    "author": "Jacklee",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Indonesian_kue_lapis_legit_-_20130217.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-i-nongsa",
+    "location": "巴淡岛农沙海滨",
+    "author": "Hartanto Kosasih",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/a-beach-with-plants-and-water--DsFSM11laY",
+    "licenseUrl": "https://unsplash.com/license",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "belitung",
+    "location": "勿里洞岛丹戎丁宜海滩",
+    "author": "dwi damarnesia",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/a-group-of-rocks-in-a-pond--GvkH20BgNg",
+    "licenseUrl": "https://unsplash.com/license",
+    "title": "A group of rocks in a pond",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-i-tanjung-pandan",
+    "location": "勿里洞岛丹戎潘丹市区",
+    "author": "Othello95",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Downtown_Tanjung_Pandan.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "manado",
+    "location": "美娜多布纳肯岛西岸",
+    "author": "Fabio Achilli",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:A_Beach,_Bunaken,_Sulawesi_(15029920747).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "A Beach, Bunaken, Sulawesi",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-i-tinutuan",
+    "location": "美娜多蔬菜粥配咸鱼与辣椒酱",
+    "author": "mattjlc",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tinutuan_with_salted_fish_and_sambal.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "raja-ampat",
+    "location": "四王群岛皮艾内莫礁湖",
+    "author": "peter harris",
+    "license": "CC0 1.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Piaynemo,_Raja_Ampat_(31683906917).jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "Piaynemo, Raja Ampat",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-i-papeda",
+    "location": "印尼东部西米糊配黄鱼汤",
+    "author": "Gunawan Kartapranata",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Papeda,_Kuah_Kuning,_Ikan_Tude_Bakar_1.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-i-kri",
+    "location": "四王群岛曼苏阿尔岛",
+    "author": "Mr Asideg",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Raja_Ampat_-_Mansuar_Island_01.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "cebu",
+    "location": "菲律宾宿务墨宝巴斯达科海滩",
+    "author": "George Parrilla",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Basdako_Beach_Moalboal.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-pk-moalboal-snorkel",
+    "location": "菲律宾宿务墨宝海边浮潜",
+    "author": "Messerschmitt Hsu",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/scenic-boat-and-snorkeling-at-moalboal-philippines-35487680/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "缩放、裁切并转为 WebP。",
+    "title": "Scenic Boat and Snorkeling at Moalboal, Philippines"
+  },
+  {
+    "id": "v-pk-kinilaw",
+    "location": "菲律宾酸拌生鱼 Kinilaw",
+    "author": "George Parrilla",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/georgeparrilla/3095335706/",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。",
+    "title": "Kinilaw na Isda (Raw Grouper) in hot coconut milk"
+  },
+  {
+    "id": "v-pk-mactan-shore",
+    "location": "菲律宾宿务拉普拉普市海岸",
+    "author": "David Pinheiro",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/aerial-view-of-tropical-pier-and-turquoise-water-40534608/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。",
+    "title": "Aerial View of Tropical Pier and Turquoise Water"
+  },
+  {
+    "id": "bohol",
+    "location": "菲律宾薄荷岛邦劳阿罗娜海滩",
+    "author": "Patrickroque01",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Alona_Beach_seafront_%28Panglao%2C_Bohol%3B_01-09-2023%29.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-pk-grilled-squid",
+    "location": "炭烤鱿鱼摆盘",
+    "author": "ธันยกร ไกรสร",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/cooked-squid-on-white-ceramic-plate-10836201/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。",
+    "title": "Cooked Squid on White Ceramic Plate"
+  },
+  {
+    "id": "el-nido",
+    "location": "菲律宾巴拉望爱妮岛大泻湖",
+    "author": "nennnn",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:El_Nido_Palawan_Big_Lagoon.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-pk-chicken-adobo",
+    "location": "菲律宾醋炖鸡 Chicken Adobo",
+    "author": "Arnold Gatilao",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Chicken_adobo_%28Philippines%29.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。",
+    "title": "Chicken adobo (Philippines).jpg"
+  },
+  {
+    "id": "v-pk-el-nido-town",
+    "location": "菲律宾爱妮镇与港湾",
+    "author": "Charlene Torres",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/scenic-aerial-view-of-el-nido-town-and-harbor-34029536/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "缩放、裁切并转为 WebP。",
+    "title": "Scenic aerial view of El Nido town and harbor"
+  },
+  {
+    "id": "coron",
+    "location": "菲律宾科隆凯央根湖码头",
+    "author": "lumoplank",
+    "license": "CC0 1.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Coron_and_Calamian_Islands_-_Coron1713.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-pk-coron-town",
+    "location": "菲律宾布苏安加岛科隆镇",
+    "author": "anne jimenez",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Coron_Town.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。",
+    "title": "Coron Town.jpg"
+  },
+  {
+    "id": "puerto-princesa",
+    "location": "菲律宾普林塞萨港地下河国家公园",
+    "author": "Ray in Manila",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Puerto_Princesa_Subterranean_River_National_Park%2C_One_of_The_New_7_Wonders_of_Nature%2C_Palawan.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-pk-crispy-pata",
+    "location": "菲律宾脆皮猪脚 Crispy Pata",
+    "author": "roland",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Crispy_pata.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。",
+    "title": "Crispy pata.jpg"
+  },
+  {
+    "id": "v-pk-puerto-sunset",
+    "location": "菲律宾普林塞萨港海上日落",
+    "author": "G David",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/sunset-over-the-sea-27054066/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "缩放、裁切并转为 WebP。",
+    "title": "Sunset Over the Sea"
+  },
+  {
+    "id": "siargao",
+    "location": "菲律宾锡亚高岛 Cloud 9 栈桥",
+    "author": "JupitReyes",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cloud_9_Boardwalk%2C_Siargao.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "siquijor",
+    "location": "菲律宾锡基霍尔岛 Coco Grove 度假海岸",
+    "author": "Renzelle Mae Abasolo",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Coco_Grove_Beach_Resort%2C_Siquijor%2C_Philippines_%288160857823%29.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-pk-cambugahay",
+    "location": "菲律宾锡基霍尔岛坎布加海瀑布",
+    "author": "Harry Fozzard",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cambugahay_Falls_DSC00147_%2834018408676%29.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。",
+    "title": "Cambugahay Falls DSC00147 (34018408676).jpg"
+  },
+  {
+    "id": "camiguin",
+    "location": "菲律宾甘米银岛海岸",
+    "author": "justDONQUE.images",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Camiguin_island_coastline.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-pk-grilled-fish",
+    "location": "菲律宾家庭烤鱼配饭",
+    "author": "Kaiser Concha",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/traditional-filipino-meal-with-fish-and-rice-37299595/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。",
+    "title": "Traditional Filipino Meal with Fish and Rice"
+  },
+  {
+    "id": "puerto-galera",
+    "location": "菲律宾加莱拉港白沙滩",
+    "author": "TheFrirish",
+    "license": "CC0 1.0",
+    "url": "https://commons.wikimedia.org/wiki/File:White_Beach_in_San_Isidro_near_Puerto_Galera.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "koh-rong",
+    "location": "柬埔寨高龙岛海滩",
+    "author": "Rômulo Gama Ferreira",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Koh_Rong_-_Cambodia_%2850925930302%29.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-pk-koh-rong-shore",
+    "location": "柬埔寨高龙岛海滩",
+    "author": "allPhoto Bangkok",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/tropical-island-beach-12001665/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。",
+    "title": "Tropical Island Beach"
+  },
+  {
+    "id": "v-pk-fish-amok",
+    "location": "柬埔寨鱼阿莫克",
+    "author": "Ben Yapp",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Fish_Amok-_Khmer_specialty.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。",
+    "title": "Fish Amok- Khmer specialty.jpg"
+  },
+  {
+    "id": "kep",
+    "location": "柬埔寨白马海滨",
+    "author": "Adam Jones",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Seafront_Scene_-_Kep_-_Cambodia_-_01_%2848543326666%29.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-pk-kep-market",
+    "location": "柬埔寨白马蟹市场摊位",
+    "author": "PsamatheM",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:06-Kep_Crab_Market_Cambodia-nX-6.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "取自 Visit Cambodia 已缩放的 WebP，页面按比例裁切。",
+    "title": "06-Kep Crab Market Cambodia-nX-6.jpg"
+  },
+  {
+    "id": "sentosa",
+    "location": "新加坡圣淘沙巴拉湾海滩",
+    "author": "Goynang",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Palawan_beach,_Sentosa.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Palawan beach, Sentosa",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-pk-satay",
+    "location": "新加坡炭烤沙爹",
+    "author": "MarPa87",
+    "license": "CC BY 2.0",
+    "url": "https://www.flickr.com/photos/marpa87/20845130191/",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。",
+    "title": "Satay @ Satay by the Bay (Singapore)"
+  },
+  {
+    "id": "east-coast",
+    "location": "新加坡东海岸公园",
+    "author": "Jens F",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/sunny-day-at-east-coast-park-singapore-33154033/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "title": "Sunny Day at East Coast Park, Singapore",
+    "changes": "预先裁切、缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-pk-joo-chiat",
+    "location": "新加坡如切土生华人店屋",
+    "author": "Cyrill",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/peranakan-houses-in-singapore-15398168/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。",
+    "title": "Peranakan Houses in Singapore"
+  },
+  {
+    "id": "okinawa",
+    "location": "冲绳本岛万座毛",
+    "author": "© CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Onna_Okinawa_Japan_Cape-Manzamo-01.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-i-okinawa-soba",
+    "location": "冲绳面配三层肉",
+    "author": "pelican",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Okinawa_soba_noodle_with_three_layers_pork_(7772006206).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-i-naha",
+    "location": "冲绳那霸国际通",
+    "author": "Roméo A.",
+    "license": "Unsplash License",
+    "url": "https://unsplash.com/photos/a-city-street-lined-with-palm-trees-and-shops-RHd0VtC0bLw",
+    "licenseUrl": "https://unsplash.com/license",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "oahu",
+    "location": "从钻石头山俯瞰欧胡岛威基基",
+    "author": "Jokazoo",
+    "license": "CC0 1.0",
+    "url": "https://commons.wikimedia.org/wiki/File:View_of_Waikiki_from_Diamond_Head.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-i-poke",
+    "location": "夏威夷 Poke 拌饭",
+    "author": "Polina Tankilevitch",
+    "license": "Pexels License",
+    "url": "https://www.pexels.com/photo/photograph-of-bowls-with-hawaiian-food-4828105/",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "裁切、缩放并转为 WebP。"
+  },
+  {
+    "id": "hurghada",
+    "location": "埃及吉夫通群岛",
+    "author": "Andrey Korchagin",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Paradise_%28Giftun%29_Island._Red_Sea._%288645636940%29.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-i-koshari",
+    "location": "埃及 Koshari 拌豆米饭",
+    "author": "furibond",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Koshari_tahrir.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  },
+  {
+    "id": "v-i-hurghada-marina",
+    "location": "赫尔格达码头",
+    "author": "Gigi Ibrahim",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hurghada_marina.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "changes": "缩放并转为 WebP，页面按比例裁切。"
+  }
+]

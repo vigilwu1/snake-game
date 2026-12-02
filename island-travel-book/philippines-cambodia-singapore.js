@@ -1,0 +1,538 @@
+const note = (title, text) => ({ title, text });
+const place = (title, text, map) => ({ title, text, map });
+const source = (label, url) => ({ label, url });
+
+const philippineClimate = source('菲律宾气象局 · 季节与气候', 'https://www.pagasa.dost.gov.ph/index.php/information/climate-philippines');
+const singaporeClimate = source('新加坡气象署 · 气候', 'https://www.weather.gov.sg/climate-climate-of-singapore/');
+
+export const philippines = [
+  {
+    id: 'cebu',
+    name: '宿务（麦克坦和墨宝）',
+    location: '菲律宾 · 中米沙鄢',
+    tagline: '沙丁鱼群与海边度假村',
+    months: [1, 2, 3, 4, 5, 12],
+    season: '12–5 月适合安排宿务海岸。麦克坦在机场旁，墨宝在宿务岛西南岸，换住时留半天坐车。',
+    styles: ['浮潜', '沙滩慢游', '吃逛'],
+    plays: [
+      place('墨宝沙丁鱼群', '从帕纳格萨马海边找当地向导下水，运气好能看到密集鱼群。海况不适合就改日。', 'Panagsama Beach, Moalboal, Cebu'),
+      place('麦克坦海边', '住海边或买酒店一日通行，在泳池和海边放松。选之前看清沙滩范围、餐费和可用设施。', 'Mactan Newtown Beach, Lapu-Lapu City'),
+      place('宿务旧城', '用半天看麦哲伦十字架和圣婴圣殿，午餐找家专做宿务烤猪的店。', 'Magellan’s Cross, Cebu City'),
+    ],
+    itinerary: [
+      '抵达麦克坦机场，在岛上住一晚，傍晚找海边餐厅吃饭。',
+      '退房后经宿务市去墨宝。早出发可在旧城停一站，中午后再往墨宝走。',
+      '早上随向导去帕纳格萨马看沙丁鱼，下午去墨宝白沙滩散步。',
+      '从墨宝返回麦克坦机场，宜选较晚的航班，为跨城车程留余量。',
+    ],
+    foods: [
+      note('宿务烤猪 · Lechon Cebu', '外皮酥脆、肉里带香料，按份点配米饭。'),
+      note('辣醋拌生鱼 · Kinilaw', '鱼肉用醋和柑橘调味，可问店家选当日新鲜鱼。'),
+      note('炭烤鸡配挂饭 · Pusô', '椰叶编成小包蒸出的米饭，常和烤鸡或烤肉一起点。'),
+    ],
+    arrival: [
+      note('麦克坦—宿务机场 CEB', '麦克坦海边酒店可打车或约接送。去宿务旧城要过桥，给高峰车流留时间。'),
+      note('宿务市到墨宝', '从 South Bus Terminal 坐经 Barili 的南向巴士到 Moalboal，再换三轮车去海边。赶时间可直接约车。'),
+    ],
+    stays: [
+      place('麦克坦 · 拉普拉普', '靠机场，适合首晚或纯酒店度假。', 'Mactan, Lapu-Lapu City, Cebu'),
+      place('墨宝 · 帕纳格萨马', '潜店、餐馆和沙丁鱼下水点近。想住在沙滩边可看北边的 Basdaku。', 'Panagsama Beach, Moalboal, Cebu'),
+    ],
+    costs: { lodging: [500, 1100], food: [320, 660], transport: [210, 510], activities: [130, 560] },
+    budgetNote: '按两地普通住宿、巴士或分摊接送、一次浮潜估算。麦克坦度假村日票和潜水另看报价。',
+    sources: [
+      source('菲律宾旅游部 · 宿务市', 'https://philippines.travel/destinations/cebu-city/index'),
+      source('菲律宾旅游部 · 墨宝与沙丁鱼群', 'https://philippines.travel/destinations/moalboal/index'),
+      philippineClimate,
+    ],
+    verified: '2026-12-01',
+  },
+  {
+    id: 'bohol',
+    name: '薄荷岛与邦劳岛',
+    location: '菲律宾 · 中米沙鄢',
+    tagline: '白沙滩、海龟与巧克力山',
+    months: [1, 2, 3, 4, 5, 12],
+    season: '12–5 月适合把邦劳海岸和薄荷岛内陆排在同一趟。巴里卡萨出海按风浪和名额安排。',
+    styles: ['浮潜', '跳岛', '沙滩慢游'],
+    plays: [
+      place('阿罗娜海滩', '傍晚在白沙海岸散步，回来在步行街吃海鲜。', 'Alona Beach, Panglao, Bohol'),
+      place('巴里卡萨岛出海', '早上出发，随当地向导在珊瑚区浮潜。问清入园、船费及装备是否包含。', 'Balicasag Island, Panglao, Bohol'),
+      place('巧克力山', '留一天坐车到卡门看圆丘群，可和罗博河安排在同一天。', 'Chocolate Hills Complex, Carmen, Bohol'),
+    ],
+    itinerary: [
+      '从邦劳机场到酒店，下午走阿罗娜海滩。',
+      '一早去巴里卡萨浮潜，回邦劳后在海边吃饭。',
+      '留一天走薄荷岛内陆，把巧克力山和罗博安排在同一路线上。',
+      '早上在酒店附近吃早餐，按航班或船班返回。',
+    ],
+    foods: [
+      note('花生之吻 · Peanut Kisses', '脆花生饼干形似巧克力山，适合当零食。'),
+      note('烤鱿鱼 · Inihaw na Pusit', '海边餐馆常见。点餐前问按份还是称重。'),
+      note('酸汤鱼 · Sinigang na Isda', '用酸味调味料煮鱼和蔬菜，适合配白米饭。'),
+    ],
+    arrival: [
+      note('邦劳国际机场 TAG', '机场在邦劳岛，从机场打车到阿罗娜或杜马陆安海滩。'),
+      note('宿务港往返', '宿务市坐快船到塔比拉兰港，再沿陆路去邦劳。提前核对渡轮的出发码头和末班。'),
+    ],
+    stays: [
+      place('邦劳 · 阿罗娜', '吃饭、挑潜店、集合出海方便。', 'Alona Beach, Panglao, Bohol'),
+      place('邦劳 · 杜马陆安', '偏安静的海边住区，出海当天可约车去集合点。', 'Dumaluan Beach, Panglao, Bohol'),
+    ],
+    costs: { lodging: [520, 1300], food: [320, 680], transport: [160, 410], activities: [350, 800] },
+    budgetNote: '以邦劳机场落地、一次巴里卡萨拼船和一次陆上拼车估算。经宿务转程的跨岛船票视来路另算。',
+    sources: [
+      source('菲律宾旅游部 · 邦劳、海滩和抵达方式', 'https://app.philippines.travel/interests/panglao'),
+      source('菲律宾旅游部 · 薄荷岛', 'https://app.philippines.travel/articles/intro-to-bohol'),
+    ],
+    verified: '2026-12-01',
+  },
+  {
+    id: 'el-nido',
+    name: '爱妮岛',
+    location: '菲律宾 · 巴拉望北部',
+    tagline: '巴奎特湾与石灰岩泻湖',
+    months: [1, 2, 3, 4, 11, 12],
+    season: '11–4 月相对干爽，适合把出海放在行程前段。泻湖线路会按海况和名额调整。',
+    styles: ['浮潜', '跳岛', '沙滩慢游'],
+    plays: [
+      place('大泻湖', '挑包含 Big Lagoon 的日游，进泻湖可划独木舟。询问泻湖名额、环境费和划艇费。', 'Big Lagoon, El Nido, Palawan'),
+      place('纳克潘海滩', '从镇上坐车往北，留半天看开阔海岸。风浪大时在岸上散步。', 'Nacpan Beach, El Nido, Palawan'),
+      place('科隆科隆看日落', '住在镇上也能乘短途车过来，挑海边步道或看海的晚餐位。', 'Corong Corong Beach, El Nido'),
+    ],
+    itinerary: [
+      '抵达里奥机场或从公主港乘车到镇上，傍晚去海边。',
+      '全天拼船去巴奎特湾，重点留给大泻湖和浮潜。',
+      '坐车去纳克潘海滩。若前一天因风浪取消，今天留给出海。',
+      '吃完早餐后到里奥机场。走公主港路线则早点出发。',
+    ],
+    foods: [
+      note('蒜香黄油虾', '可点带壳鲜虾加蒜和黄油，先确认称重方式。'),
+      note('菲律宾醋炖 · Adobo', '鸡肉或猪肉用醋、蒜和酱油焖，适合配饭。'),
+      note('烤鱼配青柠', '镇上有炭烤海鲜，可先看当天鱼获和价格。'),
+    ],
+    arrival: [
+      note('爱妮岛里奥机场 ENI', '约酒店接送或乘当地车辆到埃尔尼多镇。'),
+      note('公主港机场 PPS 转陆路', '从公主港拼车北上需数小时。短假可优先比较直达里奥的班次，回程给跨城接驳留缓冲。'),
+    ],
+    stays: [
+      place('爱妮镇中心', '走路去码头和餐馆方便，适合主要安排跳岛的人。', 'El Nido Town Proper, Palawan'),
+      place('科隆科隆', '海边日落好看，往镇中心或不同出海集合点可坐三轮车。', 'Corong Corong, El Nido, Palawan'),
+    ],
+    costs: { lodging: [580, 1350], food: [340, 760], transport: [130, 380], activities: [450, 1000] },
+    budgetNote: '以里奥机场起步、普通民宿和一次拼船估算。公主港跨城接驳、私船或第二次出海按行程加计。',
+    sources: [
+      source('菲律宾旅游部 · 爱妮岛和巴奎特群岛', 'https://www.philippines.travel/destinations/palawan-el-nido/index'),
+      source('菲律宾旅游部 · 爱妮岛抵达方式', 'https://app.philippines.travel/interests/el-nido'),
+    ],
+    verified: '2026-12-01',
+  },
+  {
+    id: 'coron',
+    name: '科隆',
+    location: '菲律宾 · 巴拉望省布苏安加岛及周边',
+    tagline: '双子泻湖、凯央根湖与沉船',
+    months: [1, 2, 3, 4, 11, 12],
+    season: '11–4 月一般较适合湖泊和海岛日游。船行时长、停靠点和能否下水取决于当天海况。',
+    styles: ['浮潜', '跳岛', '沙滩慢游'],
+    plays: [
+      place('凯央根湖与双子泻湖', '选经典科隆线，核对湖泊门票、午餐和救生衣。登上凯央根湖观景点需要走台阶。', 'Kayangan Lake, Coron, Palawan'),
+      place('马尔卡普亚岛', '喜欢白沙滩可安排一日远线。行程前问清船程和当天海况。', 'Malcapuya Island, Coron, Palawan'),
+      place('塔皮亚斯山看日落', '天气好时从镇上走台阶上观景点，俯瞰港湾。', 'Mount Tapyas, Coron, Palawan'),
+    ],
+    itinerary: [
+      '飞到布苏安加机场，坐车去科隆镇。傍晚看港湾日落。',
+      '参加经典湖泊和泻湖跳岛，回镇上吃饭。',
+      '海况合适就去马尔卡普亚等外岛。想轻松一点可去马奎尼特温泉。',
+      '在镇上吃早餐后提前去机场，给接驳车留时间。',
+    ],
+    foods: [
+      note('清汤鱼 · Tinola na Isda', '姜味鱼汤适合出海回来的晚餐，常配米饭。'),
+      note('炭烤鱿鱼', '在港镇按份点，尝试蘸带柑橘味的酱。'),
+      note('腰果', '巴拉望常见零食和伴手礼，可比较原味和糖衣两类。'),
+    ],
+    arrival: [
+      note('布苏安加机场 USU', '从机场搭拼车、酒店接送或预约车辆去科隆镇。'),
+      note('与爱妮岛联游', '两地有客船航线，依海况和班表订票。住宿主要在布苏安加岛上的科隆镇，湖泊则在近海科隆岛。'),
+    ],
+    stays: [
+      place('科隆镇近码头', '餐馆和出海集合点集中，第一次来好安排。', 'Coron Town Proper, Busuanga Island, Palawan'),
+      place('镇西沿海度假酒店', '可挑安静或带海景的房间，问清进镇和到码头的接驳。', 'Sitio Jolo, Barangay 5, Coron, Palawan'),
+    ],
+    costs: { lodging: [480, 1150], food: [300, 690], transport: [160, 410], activities: [460, 1000] },
+    budgetNote: '按布苏安加机场接驳、经典拼船和第二天较轻量的活动估算。私船、爱妮岛渡轮或持证沉船潜水另计。',
+    sources: [
+      source('菲律宾旅游部 · 科隆、湖泊和海岛', 'https://philippines.travel/destinations/coron/index'),
+      source('菲律宾旅游部 · 巴拉望', 'https://philippines.travel/destinations/palawan/index'),
+    ],
+    verified: '2026-12-01',
+  },
+  {
+    id: 'puerto-princesa',
+    name: '普林塞萨港',
+    location: '菲律宾 · 巴拉望',
+    tagline: '地下河与本田湾跳岛',
+    months: [1, 2, 3, 4, 11, 12],
+    season: '11–4 月主要安排地下河和本田湾。地下河的船程可能随天气调整，提前核对许可和集合安排。',
+    styles: ['浮潜', '跳岛', '吃逛'],
+    plays: [
+      place('公主港地下河', '去沙邦（Sabang）转乘当地船，在向导带领下进洞。订前确认景区许可、船和车是否包含。', 'Puerto Princesa Subterranean River National Park, Sabang, Palawan'),
+      place('本田湾', '从 Sta. Lourdes 码头出发选一条跳岛线，留意浮潜装备和岛上费用。', 'Honda Bay Wharf, Puerto Princesa'),
+      place('城市海滨步道', '傍晚从海湾步道看渔船，顺路找家餐馆吃饭。', 'Puerto Princesa City Baywalk, Palawan'),
+    ],
+    itinerary: [
+      '飞抵普林塞萨港，傍晚逛城市海滨步道。',
+      '全天去沙邦看地下河，返城吃巴拉望海鲜。',
+      '去本田湾拼船跳岛。如风浪不便可改市集和城里散步。',
+      '吃早餐、买腰果后前往机场。',
+    ],
+    foods: [
+      note('烤蓝枪鱼 · Blue Marlin', '在海鲜馆按份点炭烤鱼排，配柑橘和米饭。'),
+      note('酥炸猪脚 · Crispy Pata', '多人用餐适合点一份分食。'),
+      note('巴拉望腰果', '可在市区店里买原味、盐烤或糖衣口味。'),
+    ],
+    arrival: [
+      note('普林塞萨港机场 PPS', '机场在城市内，从航站楼打车、坐三轮车或约酒店接送。'),
+      note('市区去沙邦或本田湾', '两个方向各留一天。参加拼团前确认去程、接回酒店地点和费用。'),
+    ],
+    stays: [
+      place('城市海湾步道附近', '晚餐和机场交通都好安排，去两个郊外点可约接送。', 'Puerto Princesa City Baywalk'),
+      place('沙邦海滩', '想在地下河一带多住一晚，可以选靠游客中心的房间。', 'Sabang Beach, Puerto Princesa, Palawan'),
+    ],
+    costs: { lodging: [380, 800], food: [280, 570], transport: [170, 390], activities: [380, 780] },
+    budgetNote: '以普林塞萨港机场为起点。出游套餐包含的接送和午餐算在活动报价里，避免重复计费。',
+    sources: [
+      source('菲律宾旅游部 · 普林塞萨港', 'https://philippines.travel/destinations/puerto-princesa/index'),
+      source('联合国教科文组织 · 公主港地下河', 'https://whc.unesco.org/en/list/652/'),
+    ],
+    verified: '2026-12-01',
+  },
+  {
+    id: 'siargao',
+    name: '锡亚高岛',
+    location: '菲律宾 · 苏里高北部',
+    tagline: '冲浪、自然潮池与小岛',
+    months: [3, 4, 5, 6, 7, 8, 9, 10],
+    season: '3–5 月适合看海和跳岛，9–10 月可专门看浪或冲浪。东岸天气多变，以当日浪况挑点。',
+    styles: ['冲浪', '跳岛', '沙滩慢游'],
+    plays: [
+      place('Cloud 9 冲浪区', '在木栈道看浪。初学者可约当地教练，由教练按潮位和浪况选适合的海滩。', 'Cloud 9 Surfing Area, General Luna, Siargao'),
+      place('三岛船游', '从卢纳将军镇出海，可串盖亚姆、达库和裸岛，确认停靠点和午餐安排。', 'Daku Island, General Luna, Siargao'),
+      place('马格普蓬科潮池', '查低潮时间再去，海水退下后才有机会看到岩石潮池。', 'Magpupungko Rock Pools, Pilar, Siargao'),
+    ],
+    itinerary: [
+      '从机场坐车到卢纳将军镇，傍晚去 Cloud 9 看浪。',
+      '上午约一堂适合自己水平的冲浪课，下午逛小镇。',
+      '天气合适就坐船跳岛。想选陆上路线可按低潮去马格普蓬科。',
+      '吃完早餐后回机场，或去达帕港坐船。',
+    ],
+    foods: [
+      note('椰香咸糯米 · Sayongsong', '包在叶片里蒸成锥形，是苏里高一带可找的本地小吃。'),
+      note('炭烤海鲜', '在海边点鱼或鱿鱼，先确认当日鱼获和计价。'),
+      note('椰青冰沙', '找以鲜椰水或椰肉做的冰饮，适合海边回来歇脚。'),
+    ],
+    arrival: [
+      note('萨亚克机场 IAO', '机场在岛西侧，约酒店车或搭共乘面包车到卢纳将军镇。'),
+      note('从苏里高市经海路', '从苏里高市查船往锡亚高达帕港；上岸换三轮车或预约车辆去住处。'),
+    ],
+    stays: [
+      place('卢纳将军镇', '餐馆、租板、船游集合都在附近，适合初次到岛。', 'General Luna, Siargao'),
+      place('Cloud 9 附近', '方便晨昏看浪。若计划频繁下水，先询问教练不同浪点的条件。', 'Cloud 9 Surfing Area, Siargao'),
+    ],
+    costs: { lodging: [450, 1100], food: [300, 680], transport: [160, 390], activities: [300, 740] },
+    budgetNote: '以萨亚克机场为起点，按一次拼船和一堂基础冲浪课预留。专车、进阶课程或跨海船另算。',
+    sources: [
+      source('菲律宾旅游部 · 锡亚高岛', 'https://philippines.travel/destinations/siargao-island/index'),
+      source('菲律宾气象局 · 区域气候数据', 'https://pagasa.dost.gov.ph/climate/climate-data'),
+    ],
+    verified: '2026-12-01',
+  },
+  {
+    id: 'siquijor',
+    name: '锡基霍尔岛',
+    location: '菲律宾 · 米沙鄢群岛',
+    tagline: '珊瑚岸、瀑布与日落',
+    months: [1, 2, 3, 4, 5, 12],
+    season: '12–5 月可优先安排海岸和瀑布。岛上出行多靠短途车辆，岸边浮潜看潮水和风浪。',
+    styles: ['浮潜', '沙滩慢游'],
+    plays: [
+      place('帕利顿海滩', '傍晚去看椰林和日落。落潮时可沿岸散步，避开珊瑚礁区。', 'Paliton Beach, San Juan, Siquijor'),
+      place('图博德海洋保护区', '从圣胡安去岸边浮潜，向现场核对开放时段、费用和划定下水点。', 'Tubod Marine Sanctuary, Siquijor'),
+      place('坎布加海瀑布', '把内陆瀑布和拉西镇放在同半天，雨后留意步道和水位。', 'Cambugahay Falls, Lazi, Siquijor'),
+    ],
+    itinerary: [
+      '从杜马盖地坐船到岛，住圣胡安，傍晚去帕利顿。',
+      '上午去图博德浮潜，下午找一段海岸慢慢走。',
+      '约车走内陆，安排坎布加海瀑布和拉西老镇。',
+      '从酒店去码头，按船票指定港口返程。',
+    ],
+    foods: [
+      note('炭烤鸡和椰叶挂饭', '圣胡安沿线可找烤肉小店，配当地挂饭吃。'),
+      note('阿多波鸡 · Chicken Adobo', '醋蒜风味的焖鸡常和白饭同点。'),
+      note('西米椰奶甜汤 · Binignit', '菲律宾中部常见的椰奶甜食，可在镇上找。'),
+    ],
+    arrival: [
+      note('杜马盖地港往返', '从杜马盖地机场 DGT 坐车到港区，换渡轮去锡基霍尔港或拉雷纳港。按票面确认码头。'),
+      note('岛内短途', '码头可搭三轮车去圣胡安。环岛或内陆一日可预约司机。'),
+    ],
+    stays: [
+      place('圣胡安 · 帕利顿至图博德', '适合在海边住，较方便去餐馆和下水点。', 'San Juan, Siquijor'),
+      place('锡基霍尔港附近', '赶早班船或晚到更方便，可另约车去海岸。', 'Siquijor Port, Siquijor'),
+    ],
+    costs: { lodging: [420, 1000], food: [280, 550], transport: [200, 510], activities: [110, 360] },
+    budgetNote: '以杜马盖地机场起步，含渡轮、当地接驳和一次陆上一日游的分摊。跨区飞行和潜水课程另算。',
+    sources: [
+      source('菲律宾旅游部 · 锡基霍尔岛、码头及海岸', 'https://www.philippines.travel/destinations/siquijor'),
+      philippineClimate,
+    ],
+    verified: '2026-12-01',
+  },
+  {
+    id: 'camiguin',
+    name: '甘米银岛',
+    location: '菲律宾 · 北棉兰老近海',
+    tagline: '火山岛、白沙洲与温泉',
+    months: [2, 3, 4, 5],
+    season: '2–5 月可优先考虑沙洲和浮潜。去白岛先看潮水和船班，火山岛内陆也适合安排温泉。',
+    styles: ['浮潜', '跳岛', '沙滩慢游'],
+    plays: [
+      place('白岛沙洲', '从曼巴豪附近坐小船，尽量早去。沙洲无遮阴，潮水高时可走的范围会缩小。', 'White Island, Camiguin'),
+      place('曼蒂格岛', '从马希诺格海岸坐船，跟向导在海岸浮潜。', 'Mantigue Island, Mahinog, Camiguin'),
+      place('沉没公墓与温泉', '在岸边看海上十字架，顺路去阿登特温泉泡脚休息。', 'Sunken Cemetery, Catarman, Camiguin'),
+    ],
+    itinerary: [
+      '抵达曼巴豪，入住后在 Yumbing 海边吃晚餐。',
+      '早上上白岛沙洲，下午看沉没公墓海岸。',
+      '去曼蒂格岛浮潜，或换成温泉与瀑布的陆上路线。',
+      '吃早餐后前往机场或贝诺尼港。',
+    ],
+    foods: [
+      note('甘米银软面包 · Pastel de Camiguin', '夹蛋黄奶馅的软面包，可作为早餐或伴手礼。'),
+      note('兰撒果 · Lanzones', '有季节时在市场买一串，果肉带淡淡甜酸。'),
+      note('柑橘汁烤鱼', '东岸或曼巴豪的海鲜店可问当天的鱼和烹饪方式。'),
+    ],
+    arrival: [
+      note('甘米银机场 CGM', '机场靠近曼巴豪，从航站楼约车或坐三轮车去住宿处。班次需按出发日期查看。'),
+      note('经棉兰老岛转渡轮', '从 Balingoan 港搭船到贝诺尼港。从机场到港口要另留长距离车程。'),
+    ],
+    stays: [
+      place('曼巴豪 · Yumbing', '离白岛沙洲的出海点近，适合早起赶船。', 'Yumbing, Mambajao, Camiguin'),
+      place('曼巴豪镇', '餐饮和车辆选择集中，适合以镇中心出发环岛。', 'Mambajao, Camiguin'),
+    ],
+    costs: { lodging: [390, 950], food: [280, 590], transport: [140, 500], activities: [240, 550] },
+    budgetNote: '以甘米银机场起步，小船按同行分摊。若从棉兰老岛进出，陆上跨区车和往返渡轮另估。',
+    sources: [
+      source('菲律宾旅游部北棉兰老办公室 · 甘米银岛', 'https://dotregion10.com/camiguin/'),
+      source('菲律宾旅游部 · 甘米银岛与上岛提示', 'https://philippines.travel/destinations/camiguin/index'),
+    ],
+    verified: '2026-12-01',
+  },
+  {
+    id: 'puerto-galera',
+    name: '加莱拉港',
+    location: '菲律宾 · 东民都洛',
+    tagline: '从马尼拉出发的白沙滩与潜点',
+    months: [1, 2, 3, 4, 5, 12],
+    season: '12–5 月通常更适合安排白沙滩和出海。往返渡轮受海况影响，转国际航班时预留宽松。',
+    styles: ['浮潜', '沙滩慢游', '吃逛'],
+    plays: [
+      place('白沙滩', '下午看沙滩和海面，傍晚沿餐馆一带散步。', 'White Beach, Puerto Galera, Oriental Mindoro'),
+      place('沙邦潜水岸线', '先在沙邦找潜店和向导，按经验选岸边浮潜或船潜。', 'Sabang Beach, Puerto Galera, Oriental Mindoro'),
+      place('塔马劳瀑布', '海况不适合出海时，可从镇上约车去看内陆瀑布。', 'Tamaraw Falls, Puerto Galera, Oriental Mindoro'),
+    ],
+    itinerary: [
+      '从马尼拉坐巴士去八打雁港，再坐船到巴拉特罗，傍晚去白沙滩。',
+      '看海况到沙邦附近做一次水上活动，下午回酒店休息。',
+      '换一段海岸散步，如想看内陆可去塔马劳瀑布。',
+      '早班渡轮回八打雁，再乘车返马尼拉。',
+    ],
+    foods: [
+      note('烤鸡 · Chicken Inasal', '炭烤鸡配蒜饭和酱汁，海滩边找家饭馆点一份。'),
+      note('冷拌鱼 · Kinilaw', '鱼块配醋、姜和柑橘，问清是生鱼做法还是调味熟食。'),
+      note('芒果冰沙', '白沙滩边常见，想淡一些可请店家少糖。'),
+    ],
+    arrival: [
+      note('马尼拉经八打雁港', '从马尼拉搭巴士到 Batangas Port，再坐客船到 Balatero。核对当天船班和码头费用。'),
+      note('从巴拉特罗到酒店', '上岸乘电动或机动三轮车去白沙滩、沙邦或酒店。'),
+    ],
+    stays: [
+      place('白沙滩附近', '海滨、餐馆集中，步行就能到沙滩。', 'White Beach, Puerto Galera'),
+      place('沙邦', '潜店和出海集合点集中，可优先订带干燥空间的房间。', 'Sabang, Puerto Galera'),
+    ],
+    costs: { lodging: [390, 900], food: [260, 580], transport: [250, 540], activities: [160, 440] },
+    budgetNote: '从马尼拉市区巴士起算，计入八打雁港船票、上岸短途和一次普通浮潜。机场单独接送或潜水课程另计。',
+    sources: [
+      source('加莱拉港旅游办公室 · 抵达和白沙滩', 'https://www.experiencepuertogalera.com/'),
+      source('菲律宾旅游部 · 菲律宾海岸', 'https://www.philippines.travel/activities/beaches'),
+    ],
+    verified: '2026-12-01',
+  },
+];
+
+export const cambodia = [
+  {
+    id: 'koh-rong',
+    name: '高龙岛与高龙撒冷岛',
+    location: '柬埔寨 · 西哈努克港外海',
+    tagline: '西港出船，住一段白沙岸',
+    months: [1, 2, 3, 4, 11, 12],
+    season: '11–4 月通常适合上岛和海滨活动。四天可以选一座岛住，省下中途换船时间。',
+    styles: ['跳岛', '浮潜', '沙滩慢游'],
+    plays: [
+      place('高龙岛长滩 · Long Set', '在白沙滩散步，或找经营方租皮划艇。订出海前问集合地点。', 'Long Set Beach, Koh Rong, Cambodia'),
+      place('高龙岛索山海岸', '从索山村往白沙岸走一段，在渔村吃海鲜或看日落。', 'Sok San Beach, Koh Rong, Cambodia'),
+      place('高龙撒冷岛沙拉森湾', '想慢游可以在海湾住几晚，上午游泳或晒太阳，下午找海边咖啡。', 'Saracen Bay, Koh Rong Sanloem, Cambodia'),
+    ],
+    itinerary: [
+      '从西哈努克港搭船到选定岛的码头，入住后在主沙滩走一段。',
+      '选一个短途浮潜、皮划艇或当地船游，下午留给海滩。',
+      '早起沿海岸走到下一处沙滩，傍晚回住处吃海鲜。',
+      '坐船返西哈努克港。继续搭航班或跨城车时给船班留余量。',
+    ],
+    foods: [
+      note('高棉鱼阿莫克 · Fish Amok', '鱼肉拌椰奶和高棉香料蒸成软嫩口感，常配米饭。'),
+      note('新鲜烤鱿鱼', '海边店里问清一份大小，搭青柠胡椒蘸料。'),
+      note('高棉酸汤 · Samlor Machu', '有鱼、香草和酸味汤底，适合想吃清淡一餐时点。'),
+    ],
+    arrival: [
+      note('西哈努克港上岛', '在西港查运营商码头及船班，到对岸的落点应和酒店一致。各段海滩之间未必能步行。'),
+      note('西港机场 KOS 或金边在途', '从西港机场搭车到出船码头。经金边来的旅客另留陆路车程，选能从容赶上的船班。'),
+    ],
+    stays: [
+      place('高龙岛长滩或索山', '长滩方便玩海，索山偏安静。选住处时先看它对应哪一个码头。', 'Long Set Beach, Koh Rong'),
+      place('高龙撒冷岛 · 沙拉森湾', '适合以看海和放松为主，直接订到附近码头的船。', 'Saracen Bay, Koh Rong Sanloem'),
+    ],
+    costs: { lodging: [500, 1500], food: [300, 680], transport: [170, 420], activities: [140, 480] },
+    budgetNote: '以抵达西港后起算，只住一座岛。往返渡轮和接驳列进交通，金边往返西港另计。',
+    sources: [
+      source('柬埔寨旅游局 · 高龙岛、季节和船程', 'https://ctb.gov.kh/travel-tips/5'),
+      source('柬埔寨海岸地区发展机构 · 海滨与海岛', 'https://www.mpsez.gov.kh/coastal-industries/coastal-tourisim/coastal-tourism-plus'),
+    ],
+    verified: '2026-12-01',
+  },
+  {
+    id: 'kep',
+    name: '白马（Kep）',
+    location: '柬埔寨 · 南部海岸',
+    tagline: '青胡椒蟹与兔子岛',
+    months: [1, 2, 3, 4, 11, 12],
+    season: '11–4 月适合以白马做海滨慢游。想看兔子岛可选天气好的一天，船程和集合点当天核对。',
+    styles: ['吃逛', '沙滩慢游', '跳岛'],
+    plays: [
+      place('白马蟹市场', '去海边市场看鲜蟹和鱼货。想现买现做可先问重量、加工费和调味。', 'Kep Crab Market, Kep, Cambodia'),
+      place('兔子岛', '从白马码头坐船到 Koh Tonsay。带好当天饮水，并确认返程船和等候点。', 'Koh Tonsay Rabbit Island, Kep'),
+      place('白马国家公园', '天气合适走一段林荫步道，挑能看到海岸的观景段。', 'Kep National Park, Kep'),
+    ],
+    itinerary: [
+      '到白马住下，在海滨步道和白马海滩慢慢走。',
+      '去蟹市场吃午饭，下午选国家公园的一段步道。',
+      '坐船去兔子岛，或陆路去贡布看胡椒园。',
+      '早餐后搭车离开，按回金边或往海岸其他城市的车程安排。',
+    ],
+    foods: [
+      note('贡布青胡椒蟹', '用青胡椒和海蟹同炒，是白马海滨招牌。'),
+      note('烤虾与鱿鱼', '在蟹市场比较按份和称重报价。'),
+      note('高棉米粉 · Nom Banh Chok', '常见搭配是香草、蔬菜和鱼肉咖喱汁，可作早餐。'),
+    ],
+    arrival: [
+      note('从金边到白马', '查前往 Kep 的城际面包车，或预约接送。问清实际到站是否在海边住区附近。'),
+      note('从贡布到白马', '可坐短程车、约嘟嘟车或出租车去海滨和酒店，兔子岛另从白马客运码头乘船。'),
+    ],
+    stays: [
+      place('白马海滩周边', '方便散步和短途打车，适合第一次来。', 'Kep Beach, Kep, Cambodia'),
+      place('蟹市场与山脚', '吃海鲜便利，靠国家公园的一侧可找带花园民宿。', 'Kep Crab Market, Cambodia'),
+    ],
+    costs: { lodging: [340, 850], food: [280, 610], transport: [170, 480], activities: [120, 400] },
+    budgetNote: '从金边市区城际拼车起算，按白马住三晚和一次兔子岛拼船估算。长程专车另问价格。',
+    sources: [
+      source('柬埔寨海岸地区发展机构 · 白马省旅游', 'https://www.mpsez.gov.kh/coastal-industries/coastal-tourisim/tourisim-at-kep-province'),
+      source('柬埔寨公共工程与交通部 · 兔子岛和白马景点', 'https://wastemanagement.gov.kh/wp-content/uploads/2016/10/12.-MPWT-Kep-Coastal-Road-Koh-Tonsay-IEE-Aug-2021.pdf#page=45'),
+    ],
+    verified: '2026-12-01',
+  },
+];
+
+export const singapore = [
+  {
+    id: 'sentosa',
+    name: '圣淘沙',
+    location: '新加坡 · 市区南侧',
+    tagline: '城市边的海滩与亲子乐园',
+    months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    season: '全年都能排海滩和城里活动。新加坡随时可能下阵雨，上午先留给户外，雨天可进室内场馆。',
+    styles: ['沙滩慢游', '吃逛'],
+    plays: [
+      place('巴拉湾海滩', '带孩子可沿海滩步行，过吊桥到小岛观景。', 'Palawan Beach, Sentosa, Singapore'),
+      place('西乐索海滩与西乐索炮台', '白天看炮台和海港，下午在海边走走。', 'Fort Siloso, Sentosa, Singapore'),
+      place('圣淘沙名胜世界', '环球影城或新加坡海洋生态馆都适合单独排半天至一天，按兴趣选择。', 'Resorts World Sentosa, Singapore'),
+    ],
+    itinerary: [
+      '到新加坡安顿后逛港湾，晚上找熟食中心吃饭。',
+      '上圣淘沙，在西乐索和巴拉湾之间散步，傍晚看海。',
+      '选一种室内或乐园体验，或返回市区逛牛车水和滨海湾。',
+      '从港湾或市区前往樟宜机场，或在星耀樟宜吃一餐再走。',
+    ],
+    foods: [
+      note('海南鸡饭', '在港湾或市区熟食中心点白斩鸡，搭鸡油饭、辣酱和黑酱油。'),
+      note('叻沙 · Laksa', '椰奶辣汤配米粉，喜欢清爽一点可先少加辣椒酱。'),
+      note('沙爹 · Satay', '炭烤肉串配花生酱，适合当晚间小食。'),
+    ],
+    arrival: [
+      note('樟宜机场 SIN 到港湾', '坐地铁经市区换乘到 HarbourFront，或直接打车去住区。'),
+      note('港湾进岛', '从怡丰城走圣淘沙步道，或在怡丰城三楼乘 Sentosa Express。岛内海滩之间也可搭海滩接驳。'),
+    ],
+    stays: [
+      place('港湾 · HarbourFront', '四天要兼顾市区和圣淘沙，住这边过岛和换地铁都方便。', 'HarbourFront MRT Station, Singapore'),
+      place('圣淘沙岛内', '适合亲子玩乐和酒店度假，同档房价常比市区高。', 'Sentosa, Singapore'),
+    ],
+    costs: { lodging: [950, 2700], food: [420, 900], transport: [100, 290], activities: [80, 950] },
+    budgetNote: '以樟宜机场起步，住宿低端按港湾或市区普通双人房，高端考虑岛内住宿。门票按海滩加至多一项付费景点估算。',
+    sources: [
+      source('新加坡旅游局 · 圣淘沙景点与海滩', 'https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/sentosa-island/'),
+      source('圣淘沙发展局 · 进岛交通', 'https://www.sentosa.com.sg/en/getting-to-sentosa/'),
+      singaporeClimate,
+    ],
+    verified: '2026-12-01',
+  },
+  {
+    id: 'east-coast',
+    name: '东海岸公园',
+    location: '新加坡 · 加东与马林百列沿岸',
+    tagline: '海边骑行、野餐与熟食中心',
+    months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    season: '全年可与新加坡市区行程搭配，建议早晨或傍晚骑行。公园适合留半天，遇雷阵雨先到室内。',
+    styles: ['沙滩慢游', '吃逛'],
+    plays: [
+      place('东海岸骑行', '从 Marine Cove 一带出发沿海骑，想轻松一点就在勿洛码头附近折返。', 'Marine Cove, East Coast Park, Singapore'),
+      place('勿洛码头与海滨野餐', '不租车也能沿海步行，傍晚在码头看海后去附近熟食中心吃饭。', 'Bedok Jetty, East Coast Park, Singapore'),
+      place('加东与如切', '海边玩半天后回市区东部，步行看店屋、喝咖啡和吃叻沙。', 'Joo Chiat Road, Singapore'),
+    ],
+    itinerary: [
+      '抵达后住加东或市区，晚上到如切吃饭。',
+      '用半天走东海岸公园，租车骑到勿洛码头，傍晚去熟食中心。',
+      '到滨海湾散步，下午在博物馆或市区熟食中心歇脚。',
+      '在加东喝咖啡吃早饭，再前往樟宜机场。',
+    ],
+    foods: [
+      note('加东叻沙', '短米粉配椰奶辣汤，常用勺子直接吃。'),
+      note('沙爹与烤魔鬼鱼', '在东海岸舄湖熟食中心找炭烤摊。点魔鬼鱼前可问参巴酱辣度。'),
+      note('咖椰吐司', '传统早餐，搭半熟蛋和 kopi 一起点。'),
+    ],
+    arrival: [
+      note('樟宜机场 SIN', '从机场乘出租车到加东、马林百列或住处，也可搭地铁进市区再转乘。'),
+      note('市区到东海岸公园', '可坐汤申—东海岸线到 Marine Parade 或 Marine Terrace，步行经相应地下通道进公园。'),
+    ],
+    stays: [
+      place('加东与如切', '餐馆、店屋和海边都能排进一天，适合把东海岸作为重点。', 'Katong, Singapore'),
+      place('市区地铁沿线', '方便串联滨海湾等景点，选半天坐车到东海岸。', 'Downtown MRT Station, Singapore'),
+    ],
+    costs: { lodging: [800, 1800], food: [390, 840], transport: [100, 290], activities: [60, 420] },
+    budgetNote: '这是以新加坡为基地、含东海岸公园半日的 4 天 3 晚预算；活动按租车骑行及少量市区门票估算。',
+    sources: [
+      source('新加坡国家公园局 · 东海岸公园与公园地图', 'https://www.nparks.gov.sg/visit/parks/park-detail/east-coast-park/'),
+      source('新加坡陆路交通管理局 · 汤申—东海岸线', 'https://www.lta.gov.sg/content/ltagov/en/getting_around/public_transport/rail_network/thomson_east_coast_line.html'),
+      singaporeClimate,
+    ],
+    verified: '2026-12-01',
+  },
+];
